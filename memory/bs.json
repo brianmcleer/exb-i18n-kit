@@ -2963,6 +2963,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "A layer is missing from What's here?: it is switched off, or it does not show at this zoom. Switch it on in the layer list, zoom in until it shows, and right click again.": {
+  "t": "Nedostaje sloj od Šta je ovdje?: isključen je ili se ne prikazuje na ovom uvećanju. Uključi ga u listi slojeva, uvećaj dok se ne prikaže i ponovo klikni desnim dugmetom.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
+ },
  "A layer is missing: it may be outside the current map scale. Zoom in or out, and check the note beneath its name.": {
   "t": "Nedostaje sloj: može biti izvan trenutne skale karte. Zumiraj ili izađi, i provjeri bilješku ispod njenog imena.",
   "src": "libretranslate",
@@ -20609,6 +20615,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Grow or shrink the property shape before searching. A positive distance also finds features near the property. A negative distance shrinks the shape, which leaves out features that only touch its boundary. 0 = the exact shape.": {
+  "t": "Povećajte ili smanjite oblik imovine prije pretraživanja. Pozitivna udaljenost također pronalazi osobine u blizini osobine. Negativna udaljenost smanjuje oblik, koji izostavlja osobine koje samo dodiruju njegovu granicu. 0 = tačan oblik.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
+ },
  "Gujarati (ગુજરાતી)": {
   "t": "Gujarati (",
   "src": "libretranslate",
@@ -30545,6 +30557,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Or use a direct URL": {
+  "t": "Ili koristite direktni URL",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
+ },
  "or use the map": {
   "t": "ili koristite mapu",
   "src": "libretranslate",
@@ -33551,6 +33569,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Property shape": {
+  "t": "Oblik osobine",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
+ },
+ "Property shape needs the Highlight Layer. Turn it on and point it at your property layer. Until then this layer is searched by point.": {
+  "t": "Oblik imovine treba sloj za isticanje. Uključite ga i uperite ga u sloj svojine. Do tada se ovaj sloj pretražuje po tački.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
+ },
  "Provide an ArcGIS GeocodeServer URL to enable address search inside the widget. Leave blank to hide the search panel.": {
   "t": "Dati ArcGIS GeocodeServer URL-u da omogući pretraživanje adrese unutar grafičkog elementa. Ostavite prazno da sakrijete panel za pretragu.",
   "src": "libretranslate",
@@ -36131,6 +36161,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Search By": {
+  "t": "_Pretrage",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
+ },
  "Search by address": {
   "t": "Traži po adresi",
   "src": "libretranslate",
@@ -36268,6 +36304,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Search point": {
+  "t": "_Pretraga",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
  },
  "Search Radius": {
   "t": "_Pretrage",
@@ -44513,6 +44555,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Turn layers on or off in the layer list while the list is open and it updates by itself.": {
+  "t": "Uključite ili isključite slojeve u listi slojeva dok je lista otvorena i sama ažurira.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
+ },
  "Turn on Buffer to also catch records within a set distance of what you drew. Set the distance and unit next to it.": {
   "t": "Uključite Buffera da uhvati rekorde unutar postavljene udaljenosti od onoga što ste nacrtali. Postavite udaljenost i jedinicu pored njega.",
   "src": "libretranslate",
@@ -45989,6 +46037,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Uses the property outline from the Highlight Layer. Features that only touch the boundary are included. To leave them out, set a small negative buffer distance, for example -1.": {
+  "t": "Koristi opis osobine iz sloja za isticanje. Karakteristike koje dodiruju granicu su uključene. Da biste ih izostavili, postavite malu negativnu udaljenost između međuspremnika, na primjer -1.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
+ },
  "Uses the same shared telemetry module as the other custom widgets. No events are sent unless this organization has configured a telemetry destination.": {
   "t": "Koristi isti modul zajedničke telemetrije kao i drugi prilagođeni grafički elementi. Nema događaja koji su poslani osim ako ova organizacija nije konfigurirala odredište telemetrije.",
   "src": "libretranslate",
@@ -46637,6 +46691,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "What this layer is searched with. Search point uses the address point or the spot clicked on the map. Property shape uses the outline from the Highlight Layer, so a feature that covers any part of the property is found.": {
+  "t": "Ono čime se pretražuje ovaj sloj. Pretraga koristi tačku za adresu ili mjesto kliknuto na karti. Oblik osobine koristi obrise iz sloja za isticanje, tako da je osobina koja pokriva bilo koji dio objekta pronađena.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
+ },
  "What to save": {
   "t": "Šta snimiti",
   "src": "libretranslate",
@@ -46672,6 +46732,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "What's here? searches every layer that is switched on and showing at the current zoom, around the spot you clicked, and lists what it finds, one row per feature.": {
+  "t": "Šta je ovde? Pretražuje svaki sloj koji je uključen i pokazuje na trenutnom uvećanju, oko mesta na koje ste kliknuli, i navodi šta nađe, jedan red po osobini.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-11-30"
  },
  "What's here? searches the map layers around the spot you clicked and lists what it finds, one row per feature.": {
   "t": "Šta je ovde? Pretražuje slojeve mapa oko mesta na koje ste kliknuli i navodi šta nađe, jedan red po osobini.",
