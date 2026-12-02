@@ -287,6 +287,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "\"{name}\" is for repairs. It lists the valves that shut off your starting points and shows the pipes that lose water.": {
+  "t": "\"{name}\"สําหรับซ่อมแซม มันระบุวาล์วที่ปิดจุดเริ่มต้นของคุณ และแสดงท่อที่สูญเสียน้ํา",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "\"{name}\" is greyed out: the widget has no map to click, or the map is still loading. Type the address instead.": {
   "t": "\"{name}\"มีสีเทาออก: วิดเจ็ตมีแผนที่ที่จะคลิกไม่ได้ หรือแผนที่ยังคงโหลด พิมพ์ที่อยู่แทน",
   "src": "libretranslate",
@@ -304,6 +310,18 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "\"{name}\" shows everything joined to your starting points. A part that does not light up is not joined in the map data, which is often a small gap worth reporting.": {
+  "t": "\"{name}\"แสดงทุกอย่างที่เข้าคู่กับจุดเริ่มต้น ส่วน ที่ ไม่ สว่าง ขึ้น มา ไม่ ได้ มี การ เชื่อม โยง ข้อมูล ใน แผนที่ ซึ่ง บ่อย ครั้ง เป็น ช่อง ว่าง เล็ก ๆ ที่ คุ้ม ค่า กับ การ รายงาน.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "\"{name}\" shows only the part between the nearest valves.": {
+  "t": "\"{name}\"แสดงเฉพาะส่วนระหว่างวาล์วที่ใกล้ที่สุด",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "\"All\" placeholder": {
   "t": "ที่อยู่ \"ทั้งหมด\"",
@@ -611,6 +629,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "{beforeCount} feature(s) selected, but none have mailing data: likely confidential records. Nothing to print.": {
+  "t": "{beforeCount} คุณสมบัติที่ถูกเลือกไว้ แต่ยังไม่มีข้อมูลจดหมายเวียน: น่าจะเป็นบันทึกลับ ไม่มีอะไรให้พิมพ์",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "{browser} cannot write to a folder directly, so sharing works by reading the folder and downloading saves into it.": {
   "t": "{browser} ไม่สามารถเขียนไปยังโฟลเดอร์โดยตรงได้ ดังนั้นการแบ่งปันการทํางานโดยการอ่านโฟลเดอร์และดาวน์โหลดจะถูกบันทึกลงแฟ้ม",
   "src": "libretranslate",
@@ -874,6 +898,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "{count} selected": {
+  "t": "{count} เลือก",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{count} text graphics cleared": {
   "t": "{count} กราฟิกข้อความ ล้าง",
@@ -1205,11 +1235,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "{label} field": {
+  "t": "{label} ช่องข้อมูล",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "{label} filter options": {
   "t": "{label} ตัวเลือกการกรอง",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "{label} is already in the list.": {
+  "t": "{label} มันอยู่ในรายชื่ออยู่แล้ว",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{label} result": {
   "t": "{label} ผล",
@@ -1324,6 +1366,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "{length} feature(s) selected, but none have mailing data: likely confidential records. Nothing to export.": {
+  "t": "{length} คุณสมบัติที่ถูกเลือกไว้ แต่ยังไม่มีข้อมูลจดหมายเวียน: น่าจะเป็นบันทึกลับ ไม่มีอะไรส่งออก",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{length} features highlighted with enhanced visualization": {
   "t": "{length} คุณสมบัติที่เน้นด้วยภาพเสริม",
@@ -1684,6 +1732,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "{pipes} pipes, {valves} valves": {
+  "t": "{pipes} ท่อ {valves} วาล์ว",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{point}: click once to record the location of a spot on the map.": {
   "t": "{point}คลิกหนึ่งครั้งเพื่อบันทึกตําแหน่งของตําแหน่งบนแผนที่",
@@ -2189,6 +2243,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "{valves} valves to close, {pipes} pipes out of water": {
+  "t": "{valves} วาล์วปิด {pipes} ท่อน้ําทิ้ง",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "{visibilityRange}: sets how far in or out you must be zoomed before the layer draws.": {
   "t": "{visibilityRange}วางระยะเข้าหรือออก คุณต้องขยายก่อนการวาดชั้น",
   "src": "libretranslate",
@@ -2645,11 +2705,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "123 Main Street": {
+  "t": "123 ถนนหลัก พ.ศ.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "1¾\" × ½\" — 80 return-address labels": {
   "t": "13⁄4\". × 1/⁄2\" — 80 About-adhouseป้าย",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "1¾\" × ½\", 80 return-address labels": {
+  "t": "13⁄4\"*****[*] ×2\", ตราประกอบการกลับมา 80",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "14 pt": {
   "t": "14 pt",
@@ -2753,6 +2825,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "2⅝\" × 1\", 30 labels": {
+  "t": "25⁄8 \"x1\", 30 ป้าย",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "28px": {
   "t": "28px",
   "src": "libretranslate",
@@ -2801,11 +2879,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "3½\" × 5\", 4 shipping labels": {
+  "t": "31⁄2 \"x5\", 4 ฉลากจัดส่ง",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "3⅓\" × 4\" — 6 labels": {
   "t": "31⁄3 \"x4\" — 6 ฉลาก",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "3⅓\" × 4\", 6 labels": {
+  "t": "31⁄3 \"x4\", 6 ฉลาก",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "32-bit Portable Network Graphics (PNG32)": {
   "t": "ขนาด 32 บิต Portable Network Profiles (PNG32)",
@@ -2855,17 +2945,35 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "4\" × 1\", 20 labels": {
+  "t": "4 \"x1\", 20 ป้าย",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "4\" × 1⅓\" — 14 labels": {
   "t": "4 \"x 11/3\" — 14 ป้าย",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "4\" × 1⅓\", 14 labels": {
+  "t": "4 \"x 11 ⁄3\", 14 ป้าย",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "4\" × 2\" — 10 labels": {
   "t": "4 \"x2\" — 10 ฉลาก",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "4\" × 2\", 10 labels": {
+  "t": "4 \"x2\", 10 ฉลาก",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "40px": {
   "t": "40px",
@@ -2993,6 +3101,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "8\" × 10\", 1 full-sheet label": {
+  "t": "8 \"x10\", 1 ถาดเต็ม",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "8mm": {
   "t": "8 มม.",
   "src": "libretranslate",
@@ -3053,6 +3167,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "A barrier is a spot the trace cannot pass, such as a valve you already know is closed.": {
+  "t": "อุปสรรค คือ จุด ที่ ร่อง รอย ไม่ สามารถ ผ่าน ได้ เช่น วาล์ว ที่ คุณ รู้ อยู่ แล้ว ปิด อยู่.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "A basemap could not be loaded for comparison: choose another basemap, or close compare and open it again.": {
   "t": "ไม่ สามารถ ใส่ เบสแมป เพื่อ เปรียบ เทียบ ได้:",
   "src": "libretranslate",
@@ -3082,6 +3202,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-11-23"
+ },
+ "A calculated field shows the result of a formula for each record, such as one field divided by another. Put field names in curly braces and use + - * / and brackets. You can also use round, abs, min, max, floor, ceil and sqrt. For a percent, multiply by 100 and set Number format to Percent. To remove a calculated field, clear its checkbox. Example:": {
+  "t": "สนาม ที่ คํานวณ แล้ว แสดง ถึง ผล ของ สูตร สําหรับ แผ่น เสียง แต่ ละ แผ่น เช่น สนาม หนึ่ง หารด้วย อีก แผ่น หนึ่ง. ใส่ ชื่อ สนาม ลง ใน ขา เฟือง และ ใช้ + - * / และ ติด วงเล็บ. คุณสามารถใช้รอบ, abs, นาที, สูงสุด, ชั้น, ซีซิลและตาราง สําหรับเปอร์เซ็นต์ คูณด้วย 100 และตั้งค่ารูปแบบตัวเลขเป็นเปอร์เซ็นต์ เพื่อลบช่องข้อมูลที่มีการคํานวณ ให้ล้างกล่องตรวจสอบ ตัวอย่าง:",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "a camera with the number of pictures": {
   "t": "กล้องที่มีจํานวนรูปภาพ",
@@ -3239,6 +3365,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "A layer in the map": {
+  "t": "เลเยอร์ในแผนที่",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "A layer inside a group shows only when the group is on too. If a ticked layer is missing from the map, check its group.": {
   "t": "เลเยอร์ภายในกลุ่ม แสดงเฉพาะเมื่อกลุ่มเปิดแสดง หาก ไม่ มี การ ตรวจ สอบ จาก แผนที่ ให้ ตรวจ สอบ กลุ่ม ของ มัน.",
   "src": "libretranslate",
@@ -3310,6 +3442,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "A layer that is not in the map": {
+  "t": "ชั้นที่ไม่ได้อยู่ในแผนที่",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "A layer with a start and an end date shows while the slider is inside that span.": {
   "t": "เลเยอร์ที่มีวันเริ่มต้นและวันสิ้นสุดที่แสดงในขณะที่แถบเลื่อนอยู่ภายในช่วงที่",
@@ -3389,6 +3527,12 @@
   "reviewed": false,
   "added": "2026-11-30"
  },
+ "A message says an address layer could not be loaded: the layer this widget reads did not answer. Reload the page and try again.": {
+  "t": "จดหมายบอกว่า ไม่สามารถเรียกใช้ชั้นที่อยู่ได้: ชั้นที่วิดเจ็ตอ่านไม่สามารถตอบได้ เรียกหน้าเว็บใหม่อีกครั้งแล้วลองใหม่อีกครั้ง",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "A message says the map's spatial reference cannot be converted: this widget reads Web Mercator, WGS84, UTM and Colorado State Plane maps. Ask whoever built this app about the map's coordinate system.": {
   "t": "ข้อความที่บอกว่า การอ้างอิงพื้นที่แผนที่ไม่สามารถเปลี่ยนแปลงได้: วิดเจ็ตนี้อ่านเว็บเมอร์เควอร์เกี้ยน, WGS84, ยูทีเอ็มและโคโลราโด แผนที่การบิน ถามคนที่สร้างแอพนี้ เกี่ยวกับระบบพิกัดแผนที่",
   "src": "libretranslate",
@@ -3454,6 +3598,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "A pump sits inside this section. Turn the pump off as well as closing these valves.": {
+  "t": "ปั๊มอยู่ภายในส่วนนี้ ปิดปั๊มรวมทั้งปิดวาล์วเหล่านี้",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "A red message says the Tickets layer was not found: the layer title in the settings does not match the web map. Check spelling and capitalization.": {
   "t": "ไม่พบข้อความที่สีแดง: เลเยอร์ของตั๋ว: หัวเรื่องชั้นในการตั้งค่าไม่ตรงกับแผนที่เว็บ ตรวจสอบการสะกดและทุน",
@@ -3580,6 +3730,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "A starting point is where the trace begins. Add as many as you need.": {
+  "t": "จุดเริ่มต้น คือที่ที่ร่องรอยเริ่มต้น เพิ่มเท่าไหร่ก็ได้ที่ต้องการ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "A Story chapters section in the widget: capture the date, view, layers and basemap, write text and notes, then copy the XML into these settings.": {
   "t": "ส่วนของเนื้อเรื่องในวิดเจ็ต: จับภาพวันที่, มุมมอง, ชั้น และฐาน, เขียนข้อความและบันทึกต่าง ๆ จากนั้นคัดลอก XML ลงในการตั้งค่าเหล่านี้",
@@ -4001,6 +4157,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Add at least one starting point.": {
+  "t": "เพิ่มอย่างน้อยหนึ่งจุดเริ่มต้น",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Add barriers for the trace.": {
+  "t": "เพิ่มสิ่งกีดขวางสําหรับติดตาม",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Add basemap": {
   "t": "เพิ่มฐานแมพ",
   "src": "libretranslate",
@@ -4024,6 +4192,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Add calculated field": {
+  "t": "เพิ่มช่องคํานวณ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Add chapter": {
   "t": "เพิ่มบท",
@@ -4343,6 +4517,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Add point": {
+  "t": "เพิ่มจุด",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Add Popup Override": {
   "t": "เพิ่มการแทนที่การป๊อปอัป",
   "src": "libretranslate",
@@ -4396,6 +4576,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Add starting points for the trace.": {
+  "t": "เพิ่มจุดเริ่มต้นสําหรับติดตาม",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Add supplementary text, contact info, links, or action buttons specific to this data layer.": {
   "t": "เพิ่มข้อความเสริม, ข้อมูลที่อยู่ติดต่อ, ลิงก์ หรือปุ่มการกระทํา ที่ระบุไปยังเลเยอร์ข้อมูลนี้",
@@ -4498,6 +4684,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Added {label}.": {
+  "t": "เพิ่ม {label}.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Added {name} under your layers.": {
   "t": "เพิ่ม {name} ใต้ชั้นของคุณ",
@@ -4648,6 +4840,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Address 2 (unit, suite)": {
+  "t": "ที่อยู่ 2 (หน่วย, ชุดชุด)",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Address check table": {
   "t": "ตารางตรวจสอบที่อยู่",
@@ -5765,6 +5963,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "An address layer could not be loaded. Ask the person who built this app to check the layer in the widget settings.": {
+  "t": "ไม่สามารถเรียกใช้เลเยอร์ที่อยู่ได้ ถามคนที่สร้างโปรแกรมนี้ เพื่อตรวจสอบชั้นต่าง ๆ ในการตั้งค่าวิดเจ็ต",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "An address right on the edge of an area still matches. The widget looks a short distance around the point.": {
   "t": "ที่อยู่ของบริเวณใกล้เคียง วิดเจ็ตมีลักษณะเป็นระยะทางที่สั้นรอบจุด",
   "src": "libretranslate",
@@ -5914,6 +6118,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Anytown, ST 12345": {
+  "t": "เมืองใด ST 12345",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Apartment, suite, unit, etc. (optional)": {
   "t": "อพาร์ทเมนท์, ห้องสวีท, หน่วย, ฯลฯ",
@@ -7163,6 +7373,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Barrier": {
+  "t": "เงื่อนไข",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Barriers ({count})": {
+  "t": "หมี (พ.ศ.{count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Base": {
   "t": "ฐาน",
   "src": "libretranslate",
@@ -8159,6 +8381,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Calculated field": {
+  "t": "ช่องข้อมูลที่คํานวณไว้แล้ว",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Calculating...": {
   "t": "กําลังคํานวณ...",
   "src": "libretranslate",
@@ -8932,6 +9160,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Check the result against what you know in the field before closing anything.": {
+  "t": "ตรวจ ดู ผล จาก สิ่ง ที่ คุณ รู้ ใน เขต ประกาศ ก่อน ปิด สิ่ง ใด ๆ.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Check the result template:": {
   "t": "ตรวจสอบแม่แบบผลลัพธ์:",
@@ -9899,6 +10133,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Clear results": {
+  "t": "ล้างผล",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Clear results and start new search": {
   "t": "ล้างผลและเริ่มการค้นหาใหม่",
   "src": "libretranslate",
@@ -10150,6 +10390,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Click a pipe or valve on the map.": {
+  "t": "คลิกท่อหรือวาล์วบนแผนที่",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Click a result to move the map to it and open its details.": {
   "t": "คลิกผลลัพธ์เพื่อย้ายแผนที่ไปยังและเปิดรายละเอียด",
@@ -10426,6 +10672,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-26"
+ },
+ "Click Print labels to open the sheet in a new tab with the print dialog ready.": {
+  "t": "คลิกป้ายการพิมพ์เพื่อเปิดแผ่นงานในแท็บใหม่ โดยพร้อมกล่องโต้ตอบการพิมพ์",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Click Print to open the sheet in a new tab with the print dialog ready.": {
   "t": "คลิกการพิมพ์เพื่อเปิดแผ่นงานในแท็บใหม่ โดยพร้อมกล่องโต้ตอบการพิมพ์",
@@ -10852,6 +11104,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "Clicking right on a valve picks the valve. Clicking anywhere else on a pipe picks the pipe.": {
+  "t": "การคลิกขวาบนวาล์ว จะดึงวาล์ว คลิ๊กที่ไหนก็ได้บนท่อ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Clicking the basemap with the check mark applies that same basemap again.": {
   "t": "คลิกฐานแมปด้วยเครื่องหมายเช็ค ใช้ฐานแมปเดิมอีกที",
@@ -12089,6 +12347,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "Connected up to valves": {
+  "t": "เชื่อมต่อกับวาล์ว",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Connected. {total} active in the table, {shown} would show in this app right now.": {
   "t": "เชื่อมต่อแล้ว {total} ที่ทํางานบนโต๊ะ {shown} จะแสดงในแอพนี้ตอนนี้",
   "src": "libretranslate",
@@ -12172,6 +12436,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Contacting service...": {
+  "t": "กําลังติดต่อบริการ...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Container Type": {
   "t": "ชนิดตัวบรรจุ",
@@ -12749,6 +13019,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Copy list": {
+  "t": "คัดลอกรายการ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Copy log": {
   "t": "คัดลอกปูมบันทึก",
   "src": "libretranslate",
@@ -12899,6 +13175,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Could not connect to the selected map. The map may still be loading. Please wait and try again.": {
+  "t": "ไม่สามารถเชื่อมต่อไปยังแผนที่ที่เลือกไว้ได้ แผนที่อาจจะยังโหลดอยู่ โปรดรอและลองอีกครั้ง",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Could not copy the link": {
   "t": "ไม่สามารถคัดลอกลิงก์ได้",
   "src": "libretranslate",
@@ -13024,6 +13306,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-11-30"
+ },
+ "Could not read this layer. Check the URL and that you can open it in a browser.": {
+  "t": "ไม่สามารถอ่านเลเยอร์นี้ได้ โปรดตรวจสอบที่อยู่ URL และคุณสามารถเปิดมันได้ในเบราว์เซอร์ได้",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Could not read widgets from app config.": {
   "t": "ไม่สามารถอ่านวิดเจ็ตจากการปรับแต่งโปรแกรมได้",
@@ -13774,6 +14062,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Data added to this app": {
+  "t": "ข้อมูลที่ถูกเพิ่มไปยังโปรแกรมนี้",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Data Font Size": {
   "t": "ขนาดตัวอักษรข้อมูล",
@@ -15707,6 +16001,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Done adding": {
+  "t": "เพิ่มเสร็จแล้ว",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Donut Chart": {
   "t": "สร้างแผนภูมิ K",
   "src": "libretranslate",
@@ -17039,6 +17339,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Each point shows on the map: green for a starting point, red for a barrier. Remove one with the X beside it in the list.": {
+  "t": "แต่ละจุดแสดงบนแผนที่ สีเขียวสําหรับจุดเริ่มต้น สีแดงเป็นอุปสรรค ลบอันที่มี X อยู่ข้างๆ ในรายการ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Each result opens the popup already configured on its layer. For": {
   "t": "แต่ละผลลัพธ์จะเปิดป๊อปอัปที่ปรับแต่งไว้แล้วกับเลเยอร์ สําหรับ",
   "src": "libretranslate",
@@ -18281,6 +18587,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "Enter a URL first.": {
+  "t": "ป้อนที่อยู่ URL ก่อน",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Enter a URL or select a data source": {
   "t": "ป้อนที่อยู่ URL หรือเลือกแหล่งข้อมูล",
   "src": "libretranslate",
@@ -18515,6 +18827,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Enter the URL of one layer. It ends with a layer number, for example /FeatureServer/0.": {
+  "t": "ป้อนที่อยู่ URL ของ 1 ชั้น ตอนจบด้วยหมายเลขชั้น ตัวอย่างเช่น / เครื่องแม่ข่าย/0",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Enter the Well-Known ID (EPSG code) for your coordinate system. Examples: 2180 (Poland ETRS89), 25832 (Germany ETRS89 UTM32), 27700 (UK OSGB 1936).": {
   "t": "ใส่เลขประจําตัวที่รู้จักดี (รหัส ESG) สําหรับระบบพิกัดของคุณ ตัวอย่าง: 2180 (พ.ศ.",
   "src": "libretranslate",
@@ -18718,6 +19036,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Error: {detail}": {
+  "t": "ผิดพลาด: {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Error: {err}": {
   "t": "ผิดพลาด: {err}",
@@ -18934,6 +19258,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Every trace type is turned off in the widget settings.": {
+  "t": "ทุกร่องรอยถูกปิดในการตั้งค่าวิดเจ็ต",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Everyone in the organization": {
   "t": "ทุกคนในองค์กร",
@@ -19522,6 +19852,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Export failed: {detail}": {
+  "t": "การส่งออกล้มเหลว: {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Export failed: {value1}": {
   "t": "การส่งออกล้มเหลว: {value1}",
@@ -20285,6 +20621,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Features found": {
+  "t": "พบคุณสมบัติต่าง ๆ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Features found: {features}. Layers: {layers}. Click an item to view details.": {
   "t": "พบคุณสมบัติ: {features}เลเยอร์: {layers}คลิกรายการเพื่อดูรายละเอียด",
   "src": "libretranslate",
@@ -21029,6 +21371,24 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Finds every pipe and point joined to the starting points.": {
+  "t": "หาทุกท่อและจุดต่อกับจุดเริ่มต้น",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Finds the valves that shut off the starting points and the pipes that lose water.": {
+  "t": "หาวาล์วที่ปิดจุดเริ่มต้น และท่อที่สูญเสียน้ํา",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Finds what is joined to the starting points, stopping at the nearest valves.": {
+  "t": "หาสิ่งที่เชื่อมโยงกับจุดเริ่มต้น หยุดที่วาล์วที่ใกล้ที่สุด",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Finish": {
   "t": "เสร็จสิ้น",
   "src": "libretranslate",
@@ -21713,6 +22073,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "For the Record selection changes trigger. When this is on, the report covers every selected feature together: the layer they were selected from lists exactly those features, and every other layer is searched with their combined shape. When it is off, the report is made at the first selected feature only.": {
+  "t": "สําหรับการเลือกบันทึกเปลี่ยนแปลง เมื่อ เปิด ดู รายงาน นี้ รายงาน จะ ครอบ คลุม ทุก ส่วน ที่ เลือก ไว้ ด้วย กัน: ชั้น ต่าง ๆ ที่ พวก เขา เลือก จาก รายการ คุณลักษณะ เหล่า นั้น อย่าง ถูก ต้อง และ ชั้น อื่น ๆ ทุก ชั้น จะ ถูก ค้น ด้วย รูป ร่าง รวม. เมื่อ ปิด รายงาน นี้ จะ มี การ รายงาน ใน ลักษณะ ที่ เลือก ครั้ง แรก เท่า นั้น.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "for this view. The map widget selection will NOT be changed.": {
   "t": "สําหรับมุมมองนี้ การเลือกวิดเจ็ตบนแผนที่จะไม่ถูกเปลี่ยนแปลง",
   "src": "libretranslate",
@@ -21814,6 +22180,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Formula": {
+  "t": "สูตร",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Forward": {
   "t": "ส่งต่อ",
@@ -22258,6 +22630,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Geocoder reachable.": {
+  "t": "เข้าถึงรหัสได้",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Geocoder URL": {
   "t": "ที่อยู่ URL ของ Goocode",
@@ -24857,6 +25235,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Import failed: {detail}": {
+  "t": "ล้มเหลวในการนําเข้า: {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Import failed: {value1}": {
   "t": "ล้มเหลวในการนําเข้า: {value1}",
   "src": "libretranslate",
@@ -25481,6 +25865,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Inputs": {
+  "t": "นําเข้า",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Insert (always add new)": {
   "t": "แทรก (มักจะเพิ่มใหม่)",
   "src": "libretranslate",
@@ -25727,6 +26117,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Irrigation water is under pressure and can come from more than one side. The tool checks every side, so a valve only makes the list when water can still reach it.": {
+  "t": "น้ํา ระเหย อยู่ ภาย ใต้ ความ กดดัน และ อาจ มา จาก อีก ด้าน หนึ่ง. เครื่อง มือ นี้ ตรวจ ทุก ด้าน ดัง นั้น วาล์ว จึง ทํา รายการ เฉพาะ เมื่อ น้ํา ยัง ไป ถึง ได้.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "is empty": {
   "t": "ว่าง",
   "src": "libretranslate",
@@ -25756,6 +26152,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "it is not a Mailing Labels settings file.": {
+  "t": "ไม่ใช่แฟ้มการตั้งค่าป้ายจดหมายเวียน",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "It picks up a parcel you clicked, features chosen in a Select, Table or Query widget, and shapes an app has drawn on the map.": {
   "t": "มันจะหยิบแพ็กเกจที่คุณคลิก, คุณสมบัติที่เลือกในตาราง, ตาราง หรือการค้นหา และรูปร่างโปรแกรมได้วาดบนแผนที่",
@@ -26963,6 +27365,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Layer source": {
+  "t": "เลเยอร์",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Layer title": {
   "t": "เลเยอร์",
   "src": "libretranslate",
@@ -27028,6 +27436,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Layer: {layer}": {
+  "t": "เลเยอร์ {layer}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Layers": {
   "t": "เลเยอร์",
@@ -28055,6 +28469,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "List copied.": {
+  "t": "คัดลอกรายการ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "List view style": {
   "t": "รูปแบบมุมมองรายการ",
   "src": "libretranslate",
@@ -28504,6 +28924,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Loading the data list...": {
+  "t": "กําลังโหลดรายการข้อมูล...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Loading updates…": {
   "t": "กําลังโหลดการปรับปรุง...",
@@ -31367,6 +31793,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Nearby valves already cut off by the others: {count}": {
+  "t": "วาล์วใกล้ ๆ นี้ได้ตัดแล้วโดยอื่น ๆ: {count}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Need at least 3 points for a polygon": {
   "t": "ต้องการอย่างน้อย 3 จุดสําหรับรูปหลายเหลี่ยม",
   "src": "libretranslate",
@@ -32087,6 +32519,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "No layers found in the selected map.": {
+  "t": "ไม่พบเลเยอร์ในแผนที่ที่เลือกไว้",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "No layers in this section": {
   "t": "ไม่มีเลเยอร์ในส่วนนี้",
   "src": "libretranslate",
@@ -32423,6 +32861,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "No pump layer is set, so the list holds every valve around the starting points.": {
+  "t": "ไม่ มี การ ตั้ง ชั้น สูบ น้ํา ไว้ ดัง นั้น รายการ เหล่า นั้น จึง บรรจุ ทุก ลิ้น รอบ จุด เริ่ม ต้น.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "No rating": {
   "t": "ไม่มีการจัดอันดับ",
   "src": "libretranslate",
@@ -32639,6 +33083,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "No valve sits between these pipes and the pump. Shut them off at the pump.": {
+  "t": "ไม่มีวาล์วอยู่ระหว่างท่อเหล่านี้และปั๊ม ปิดมันที่ปั๊ม",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "No valves were found around these pipes.": {
+  "t": "ไม่พบวาล์วรอบๆท่อ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "No visible snappable layers found.": {
   "t": "ไม่พบเลเยอร์ที่จับได้",
   "src": "libretranslate",
@@ -32794,6 +33250,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Not a field in this layer: {names}": {
+  "t": "ไม่มีสนามในชั้นนี้: {names}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Not available while Map only is on: layout elements are skipped.": {
   "t": "ยังไม่มีอยู่ขณะทําแผนที่เท่านั้น: จะข้ามองค์ประกอบของผังแป้นพิมพ์ไป",
@@ -32975,6 +33437,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Nothing found there. Zoom in and click right on a pipe or valve.": {
+  "t": "ไม่พบอะไรที่นั่น ซูมเข้าไป แล้วคลิกขวาบนท่อหรือวาล์ว",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Nothing happened after I clicked a card: wait for the blue bar to finish. If the map still does not move, reload the page and try once more.": {
   "t": "ไม่มีอะไรเกิดขึ้นหลังจากที่ฉันคลิ๊กการ์ด รอให้บาร์สีฟ้าเสร็จ ถ้า แผนที่ ยัง ไม่ เคลื่อน ที่ ให้ ใส่ หน้า ใหม่ แล้ว ลอง อีก.",
   "src": "libretranslate",
@@ -33022,6 +33490,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Nothing in this guide matches that word.": {
+  "t": "ไม่มีอะไรในคู่มือนี้ ที่ตรงกับคํานั้น",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Nothing is found where you know a feature is: the click landed just off the edge. Zoom in and click again, nearer the middle of the feature.": {
   "t": "ไม่พบที่ที่คุณทราบคุณสมบัติคือ การคลิกลงเพียงปิดขอบ ซูมเข้าไปและคลิกอีกครั้ง ใกล้ตรงกลางของคุณสมบัติ",
@@ -33304,6 +33778,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "of {total}": {
+  "t": "ของ {total}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "off": {
   "t": "ปิด",
@@ -34121,6 +34601,12 @@
   "reviewed": false,
   "added": "2026-11-23"
  },
+ "Open a result to see what it found, counted by layer.": {
+  "t": "เปิดให้เห็นสิ่งที่มันพบ นับทีละชั้น",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Open a widget in this app": {
   "t": "เปิดวิดเจ็ตในโปรแกรมนี้",
   "src": "libretranslate",
@@ -34601,6 +35087,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Other points": {
+  "t": "จุดอื่น ๆ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Other ways to look up a place": {
   "t": "วิธีหาสถานที่",
   "src": "libretranslate",
@@ -34612,6 +35104,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Out of water": {
+  "t": "♪ Offication of water (ไม่มีน้ํา)",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Outline": {
   "t": "เส้นขอบ",
@@ -35939,6 +36437,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Pick a trace type, add a starting point on the map, then press Run.": {
+  "t": "เลือกชนิดของร่องรอย เพิ่มจุดเริ่มต้นบนแผนที่ แล้วกดรัน",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Pick a traverse point on the map to hold fixed while rotating or scaling": {
   "t": "เลือกจุดเดินทางบนแผนที่ที่จะถือ ในขณะที่หมุนหรือปรับขนาด",
   "src": "libretranslate",
@@ -36148,6 +36652,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Pipes": {
+  "t": "ท่อ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Pixel tolerance used when selecting existing parcel lines to edit": {
   "t": "การคงค่าสีที่จะใช้เมื่อเลือกบรรทัดแพกเกจที่มีอยู่เพื่อแก้ไข",
@@ -37241,6 +37751,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Press \"{reset}\" to clear all points and start over.": {
+  "t": "กด \"{reset}เพื่อล้างทุกจุดและเริ่มต้นใหม่",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Press \"{run}\".": {
+  "t": "กด \"{run}\".",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Press / anywhere in the widget to jump to the search box. Escape clears it.": {
   "t": "กด / ทุกที่ในวิดเจ็ตเพื่อกระโดดไปยังกล่องการค้นหา หลบหนีล้างมัน",
   "src": "libretranslate",
@@ -38075,6 +38597,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Pumps": {
+  "t": "ปั๊ม",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Punjabi (ਪੰਜਾਬੀ)": {
   "t": "ปัญจาบี (ਪੰਜਾਬੀ)",
   "src": "libretranslate",
@@ -38507,6 +39035,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Reading the layer...": {
+  "t": "กําลังอ่านเลเยอร์...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Reading the map for dated layers...": {
   "t": "กําลังอ่านแผนที่สําหรับเลเยอร์...",
   "src": "libretranslate",
@@ -38518,6 +39052,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Reading the network...": {
+  "t": "กําลังอ่านเครือข่าย...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Reading the numbers": {
   "t": "กําลังอ่านตัวเลข",
@@ -38537,11 +39077,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Reading the result": {
+  "t": "การ อ่าน ผล",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Reading the results": {
   "t": "การ อ่าน ผล",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Reading the selection...": {
+  "t": "กําลังอ่านส่วนที่เลือก...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Reading values…": {
   "t": "กําลังอ่านค่า...",
@@ -39052,6 +39604,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Remove {label}": {
+  "t": "ลบ {label}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Remove {layerTitle}": {
   "t": "ลบ {layerTitle}",
@@ -39581,6 +40139,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Report on the whole selection": {
+  "t": "รายงานการคัดเลือกทั้งหมด",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Report Options": {
   "t": "ตัวเลือกการรายงาน",
   "src": "libretranslate",
@@ -39869,6 +40433,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "REST service URL": {
+  "t": "ที่อยู่ URL ของบริการ REST",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "REST Service URL": {
   "t": "ที่อยู่ URL ของบริการ REST",
   "src": "libretranslate",
@@ -39976,6 +40546,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Results cleared.": {
+  "t": "ผลชัดเจน",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Results found:": {
   "t": "พบผลลัพธ์:",
@@ -40475,6 +41051,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Run": {
+  "t": "ทํางาน",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Run a trace to see results here.": {
+  "t": "ตามรอยเพื่อดูผลลัพธ์ที่นี่",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Run Check data before every load. It is quick, and it catches most of the trouble.": {
   "t": "เรียกใช้การตรวจสอบข้อมูลก่อนที่จะโหลดทุกครั้ง มันรวดเร็วและจับส่วนใหญ่ของปัญหา",
   "src": "libretranslate",
@@ -40504,6 +41092,18 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "sample data": {
+  "t": "ข้อมูลตัวอย่าง",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Sample Recipient": {
+  "t": "ผู้รับตัวอย่าง",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Samples": {
   "t": "ตัวอย่าง",
@@ -40642,6 +41242,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.": {
+  "t": "บันทึกกล่าวว่า ไม่สามารถเรียกใช้เลเยอร์เป้าหมายได้: ชั้นต่าง ๆ ถูกตั้งไว้ แต่โปรแกรมไม่สามารถเปิดมันได้ โปรดตรวจสอบว่า คุณได้ลงทะเบียนและอนุญาตให้แก้ไขมัน แล้วลองใหม่อีกครั้ง ถ้ามันเกิดขึ้นต่อไป บอกเจ้าของแอพด้วย",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Save Settings": {
   "t": "บันทึกการตั้งค่า",
@@ -41423,6 +42029,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Search this guide": {
+  "t": "ค้นหาคําแนะนํานี้",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Search tickets": {
   "t": "ค้นหาจากตั๋ว",
   "src": "libretranslate",
@@ -41993,6 +42605,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Select at least one trace type.": {
+  "t": "เลือกอย่างน้อยหนึ่งประเภท",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Select by:": {
   "t": "เลือกโดย:",
   "src": "libretranslate",
@@ -42371,6 +42989,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Select traces": {
+  "t": "เลือกพาธ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Select which field contains {fieldType} data": {
   "t": "เลือกช่องข้อมูลที่บรรจุอยู่ {fieldType} ข้อมูล",
   "src": "libretranslate",
@@ -42424,6 +43048,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Selected feature": {
+  "t": "คุณสมบัติที่เลือก",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Selected features": {
   "t": "คุณสมบัติที่เลือก",
@@ -42574,6 +43204,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Selection of {count} features": {
+  "t": "การเลือก {count} คุณสมบัติ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Selection operations": {
   "t": "ปฏิบัติการการเลือก",
@@ -43079,6 +43715,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Settings exported to {file}.": {
+  "t": "ตั้งค่าที่ส่งออกไปยัง {file}.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Settings file": {
   "t": "แฟ้มการตั้งค่า",
   "src": "libretranslate",
@@ -43108,6 +43750,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Settings imported successfully.": {
+  "t": "ตั้งค่าที่นําเข้าเรียบร้อยแล้ว",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Settings imported. Remember to save the widget.": {
   "t": "ตั้งค่าที่นําเข้ามา อย่าลืมบันทึกวิดเจ็ต",
@@ -45923,6 +46571,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Start at label number, 1 to {total}": {
+  "t": "เริ่มที่จํานวนป้าย, 1 ต่อ {total}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Start collapsed when the app loads": {
   "t": "เริ่มยุบเมื่อโหลดแอพ",
   "src": "libretranslate",
@@ -45940,6 +46594,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Start here": {
+  "t": "เริ่มที่นี่",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Start here: three steps": {
   "t": "เริ่มที่นี่: สามขั้นตอน",
@@ -45994,6 +46654,24 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Starting point": {
+  "t": "จุดเริ่ม",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Starting points ({count})": {
+  "t": "จุดเริ่ม ({count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Starting points and barriers": {
+  "t": "จุดเริ่มและอุปสรรค",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "starts with": {
   "t": "เริ่มด้วย",
@@ -48167,6 +48845,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "the file could not be read.": {
+  "t": "ไม่สามารถอ่านแฟ้มได้",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The file is a PDF unless you change it: open Advanced options and pick a Format under Output. PDF is the safe choice for anything you plan to print on paper.": {
   "t": "แฟ้มนี้เป็นเอกสาร PDF จนกว่าคุณจะเปลี่ยนมัน: เปิดตัวเลือกขั้นสูงและเลือกรูปแบบใด ๆ ภายใต้การแสดงผล PDF เป็นตัวเลือกที่ปลอดภัย สําหรับสิ่งที่คุณวางแผนที่จะพิมพ์บนกระดาษ",
   "src": "libretranslate",
@@ -48178,6 +48862,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-11-23"
+ },
+ "the file is not valid XML.": {
+  "t": "แฟ้มไม่ถูกต้องสําหรับ XML",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "The file lands in your downloads folder, named after your file with the date and time.": {
   "t": "แฟ้มเหล่านี้อยู่ในโฟลเดอร์ที่ดาวน์โหลดมาแล้ว ชื่อตามวันที่และเวลาของคุณ",
@@ -48365,6 +49055,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The list could not be copied. Select the text and copy it by hand.": {
+  "t": "ไม่สามารถคัดลอกรายการได้ เลือกข้อความและคัดลอกมันด้วยมือ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The list is empty and it was not before: browsing data was cleared, or this is a different browser or computer.": {
   "t": "รายการว่างเปล่า และยังไม่ปรากฏมาก่อน: การเรียกดูข้อมูลถูกล้างแล้ว หรือจะเป็นเบราว์เซอร์หรือคอมพิวเตอร์อื่น",
   "src": "libretranslate",
@@ -48479,6 +49175,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The map shows no pump joined to the starting points, so the list holds every valve around them. The pipe data may have a gap.": {
+  "t": "แผนที่แสดงให้เห็นว่าไม่มีปั๊มที่ต่อกับจุดเริ่มต้น ดังนั้นรายการเก็บลิ้นทั้งหมดรอบตัวมัน ข้อมูลท่ออาจจะมีช่องว่าง",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The map view did not finish loading.": {
   "t": "มุมมองแผนที่ยังไม่เสร็จสิ้นการโหลด",
   "src": "libretranslate",
@@ -48545,6 +49247,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The network could not be read. {detail}": {
+  "t": "ไม่สามารถอ่านเครือข่ายได้ {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "The network has {count} edited areas that still need validating. Results near them may be out of date.": {
+  "t": "เครือข่ายมี {count} แก้ไขพื้นที่ที่ต้องการการตรวจสอบ ผล ที่ เกิด ขึ้น ใกล้ ๆ อาจ ไม่ ทัน เวลา.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The new layer appears at the top of the list. Use its three-dot menu to change its symbol or remove it.": {
   "t": "เลเยอร์ถัดไปปรากฏอยู่ด้านบนสุดของรายการ ใช้เมนู 3 จุด เพื่อเปลี่ยนสัญลักษณ์ หรือลบออกไป",
   "src": "libretranslate",
@@ -48598,6 +49312,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "The panel switches to \"{results}\". The result is also colored on the map.": {
+  "t": "แผงสลับกับ \"{results}\". ผล ก็ คือ มี สี ลง บน แผนที่ ด้วย.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "The parcel polygon is built from the Boundary Lines only, then saved with the name, description, and stated area. If no line is marked Boundary Line, no polygon is created.": {
   "t": "มี การ สร้าง แผ่น หิน รูป ลิ่ม จาก เส้น ขอบ เท่า นั้น แล้ว เก็บ ไว้ ด้วย ชื่อ, คํา พรรณนา, และ บริเวณ ที่ กล่าว ถึง. หาก ไม่ มี การ กําหนด เส้น แบ่ง ก็ ไม่ มี การ สร้าง รูปหลายเหลี่ยม.",
@@ -48893,6 +49613,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The selected feature has no mailing data: likely a confidential record. Nothing to export.": {
+  "t": "คุณสมบัติที่เลือกไม่มีข้อมูลจดหมายเวียน: น่าจะเป็นบันทึกลับ ไม่มีอะไรส่งออก",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "The selected feature has no mailing data: likely a confidential record. Nothing to print.": {
+  "t": "คุณสมบัติที่เลือกไม่มีข้อมูลจดหมายเวียน: น่าจะเป็นบันทึกลับ ไม่มีอะไรให้พิมพ์",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The selected file could not be read.": {
   "t": "ไม่สามารถอ่านแฟ้มที่เลือกไว้ได้",
   "src": "libretranslate",
@@ -48922,6 +49654,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-26"
+ },
+ "The service answered with HTTP {status}.": {
+  "t": "บริการตอบรับด้วย HTTP {status}.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "the service did not respond in time.": {
   "t": "การ รับ ใช้ ไม่ ได้ ตอบ สนอง ทัน เวลา.",
@@ -49067,6 +49805,12 @@
   "reviewed": false,
   "added": "2026-10-08"
  },
+ "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.": {
+  "t": "ชั้นของเป้าหมายตั้งอยู่ในการตั้งค่าของวิดเจ็ต แต่ไม่สามารถเรียกใช้ได้ ตรวจสอบว่าเลเยอร์ยังอยู่ในโปรแกรมอยู่ ซึ่งคุณได้ถูกเซ็นกํากับด้วยสิทธิ์ในการแก้ไขแฟ้ม และคอนโซลของเบราว์เซอร์ด้วยเหตุผลนั้น",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The text of the menu row. Leave it empty to use the name inside the file.": {
   "t": "ข้อความของแถวเมนู ปล่อยให้มันว่างไว้ใช้ชื่อภายในแฟ้ม",
   "src": "libretranslate",
@@ -49109,6 +49853,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The trace did not finish. {detail}": {
+  "t": "ร่องรอยยังไม่เสร็จ {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The trash is empty.": {
   "t": "ถังขยะว่างเปล่า",
   "src": "libretranslate",
@@ -49132,6 +49882,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "The URL responded but does not look like a GeocodeServer.": {
+  "t": "ที่อยู่ URL ตอบสนองแต่ดูไม่เหมือนเครื่องแม่ข่าย Goocode",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "The URL returned a web page, not a font - on GitHub, use the Raw file URL (raw.githubusercontent.com), not the page URL.": {
   "t": "ที่อยู่ URL ได้ส่งคืนเป็นหน้าเว็บ ไม่ใช่แบบอักษร - บนชื่อ GitHub โดยใช้ที่อยู่ URL ของแฟ้ม Raw (rough.githubusercontinent.com) ไม่ใช่ที่อยู่ URL ของหน้าเว็บ",
@@ -49607,6 +50363,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "This data has no service URL, so it cannot be used here. Pick a feature layer that comes from a service.": {
+  "t": "ข้อมูลนี้ไม่มีที่อยู่ URL ของบริการ จึงไม่สามารถใช้งานได้ที่นี่ เลือกชั้นคุณสมบัติที่มาจากบริการ",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "this device’s memory limit": {
   "t": "การ จํากัด ความ จํา ของ อุปกรณ์ นี้",
   "src": "libretranslate",
@@ -49654,6 +50416,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-26"
+ },
+ "This formula cannot be read. Check the brackets, the operators and the curly braces around field names.": {
+  "t": "ไม่สามารถอ่านสูตรนี้ได้ ดูที่วงเล็บ, ผู้ดําเนินการและสายรัดหยิกรอบชื่อสนาม",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "This guide follows the app: it only describes the buttons this app is showing you.": {
   "t": "มัคคุเทศก์นี้ทําตามแอพ มันบรรยายเฉพาะปุ่มที่โปรแกรมนี้แสดง",
@@ -49799,11 +50567,35 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "This tool follows how the pipes are joined and answers questions like which valves to close. Pick a topic below.": {
+  "t": "เครื่อง มือ นี้ ติด ตาม วิธี เชื่อม ท่อ และ ตอบ คํา ถาม ต่าง ๆ เช่น จะ ปิด วาล์ว แบบ ไหน. เลือกหัวข้อด้านล่างนี้",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "This tool is not joined to a map. The app owner needs to pick a map in the widget settings.": {
+  "t": "เครื่องมือนี้ไม่ได้เชื่อมต่อกับแผนที่ เจ้าของโปรแกรมจําเป็นต้องเลือกแผนที่ในการตั้งค่าวิดเจ็ต",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "This tool is not set up yet. The app owner needs to add the service address in the widget settings.": {
+  "t": "เครื่องมือนี้ยังไม่ได้ติดตั้ง เจ้าของโปรแกรมต้องเพิ่มที่อยู่บริการในการตั้งค่าวิดเจ็ต",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "This URL is not a geocode service Experience Builder can read.": {
   "t": "ที่อยู่ URL นี้ไม่ใช่ตัวสร้างข้อมูลภูมิศาสตร์",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "This URL is not a single feature layer.": {
+  "t": "ที่อยู่ URL นี้ไม่ใช่ชั้นของคุณสมบัติเดียว",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "This widget allows you to create printable mailing labels from feature layer data in your map.": {
   "t": "วิดเจ็ตนี้อนุญาตให้คุณสร้างป้ายจดหมายเวียนที่สามารถพิมพ์ได้ จากข้อมูลเลเยอร์ของคุณสมบัติในแผนที่ของคุณ",
@@ -50867,6 +51659,54 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "Trace finished. See the Results tab.": {
+  "t": "แทร็คเสร็จแล้ว ดูผลที่ออกมา",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace Network": {
+  "t": "เครือข่ายแทร็ค",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace result pipes": {
+  "t": "แทร็กเสียง",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace result valves": {
+  "t": "แปรงทาสี",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace starting points and barriers": {
+  "t": "ค้นหาจุดเริ่มและอุปสรรค",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace types": {
+  "t": "ชนิดของข้อมูล",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace types ({count})": {
+  "t": "ชนิดของข้อมูล{count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Tracing...": {
+  "t": "ลากเลื่อน...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Trailing": {
   "t": "การติดตาม",
   "src": "libretranslate",
@@ -51514,6 +52354,18 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Under \"{starts}\", press \"{add}\" and click the pipe or valve on the map.": {
+  "t": "ภายใต้ \"{starts}\"กด\"{add}\"และคลิกท่อหรือวาล์วบนแผนที่",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Under \"{types}\", pick what you want to know.": {
+  "t": "ภายใต้ \"{types}\"เลือกสิ่งที่คุณอยากรู้",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Under {advanced}, {section} decides how much of the map lands on the page.": {
   "t": "ภายใต้ {advanced}. {section} ตัดสินใจว่าแผนที่บนหน้ากระดาษมีมากแค่ไหน",
@@ -52301,6 +53153,12 @@
   "reviewed": false,
   "added": "2026-11-30"
  },
+ "Use a feature layer without adding it to the map. Pick it from the data added to this app, or paste its REST URL. Selected features are still outlined on the map.": {
+  "t": "ใช้เลเยอร์ของคุณสมบัติ โดยไม่ต้องเพิ่มเข้ากับแผนที่ เลือกจากข้อมูลที่ถูกเพิ่มไปยังโปรแกรมนี้ หรือวางที่อยู่ URL แบบ REST บทความ ที่ เลือก ไว้ ยัง คง ลง ไว้ ใน แผนที่.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Use a label for a scalar row expression. Leave the label blank when the Arcade returns a full Popup Element dictionary, such as { type: 'text', text: content }. Full popup expressions replace the automatically generated attribute rows.": {
   "t": "ใช้ป้ายแทนพจน์แถวสเกลาร์ ปล่อยป้ายไว้ว่างเมื่อ Acade จะส่งพจนานุกรมของอีลีเมนต์แบบเต็ม ๆ เช่น (พิมพ์: 'ข้อความ', ข้อความ: เนื้อหา} นิพจน์แบบป๊อปอัปเต็มรูปแบบ จะแทนที่แถวคุณลักษณะที่สร้างโดยอัตโนมัติ",
   "src": "libretranslate",
@@ -52864,6 +53722,42 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Valve": {
+  "t": "เลนส์",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valve to close": {
+  "t": "ปิด",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves": {
+  "t": "เลนส์",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves ({count})": {
+  "t": "วอลฟ์ (พ.ศ.{count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves to close": {
+  "t": "เลนส์ ปิด",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves to close ({count})": {
+  "t": "ปิดฉาก (พ.ศ.{count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "var(--calcite-color-status-danger, #d83020)": {
   "t": "VARIANCE(-- Ccalite-color-status-danguage, # d83020)",
@@ -54676,6 +55570,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "You can pick more than one. Each one gets its own result.": {
+  "t": "คุณเลือกได้มากกว่าหนึ่ง แต่ละอันได้ผลของมันเอง",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "You can right click on top of your own markers and notes; the menu works there too.": {
   "t": "คุณสามารถคลิกเมาส์ปุ่มขวาบนแถบข้อความและหมายเหตุของคุณเองได้; เมนูนี้จะทํางานที่นั่นด้วย",

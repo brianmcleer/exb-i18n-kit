@@ -287,6 +287,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "\"{name}\" is for repairs. It lists the valves that shut off your starting points and shows the pipes that lose water.": {
+  "t": "\" \"\"{name}\" onarımlar içindir. Başlangıç puanlarınızı kapatan kapakları listeler ve suyu kaybeden boruları gösterir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "\"{name}\" is greyed out: the widget has no map to click, or the map is still loading. Type the address instead.": {
   "t": "\" \"\"{name}\" gried out: widget'ın tıklamak için harita yok veya harita hala yükleniyor. Bunun yerine adresi yazın.",
   "src": "libretranslate",
@@ -304,6 +310,18 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "\"{name}\" shows everything joined to your starting points. A part that does not light up is not joined in the map data, which is often a small gap worth reporting.": {
+  "t": "\" \"\"{name}“Her şeyin başlangıç noktalarınıza katıldığını gösteriyor. Işık olmayan bir kısım harita verilerine katılmaz, bu genellikle küçük bir boşluk raporlamaya değer.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "\"{name}\" shows only the part between the nearest valves.": {
+  "t": "\" \"\"{name}“Sadece en yakın valfler arasındaki kısmı gösterir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "\"All\" placeholder": {
   "t": "\"All\" yer sahibi",
@@ -611,6 +629,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "{beforeCount} feature(s) selected, but none have mailing data: likely confidential records. Nothing to print.": {
+  "t": "{beforeCount} (s) seçilmiş, ancak hiçbir şey posta verileri yok: muhtemelen gizli kayıtlar. Baskı yapmak için hiçbir şey yok.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "{browser} cannot write to a folder directly, so sharing works by reading the folder and downloading saves into it.": {
   "t": "{browser} Doğrudan bir klasöre yazamaz, bu yüzden paylaşım klasörünü okuyarak çalışır ve tasarrufları ona indir.",
   "src": "libretranslate",
@@ -874,6 +898,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "{count} selected": {
+  "t": "{count} Seçilen seçilen seçilmiş seçilmiş seçilmiş seçilmiş seçilmiş seçilmiş seçilmiş seçilmiş",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{count} text graphics cleared": {
   "t": "{count} Metin grafikleri temizlendi",
@@ -1205,11 +1235,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "{label} field": {
+  "t": "{label} Alan alanı",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "{label} filter options": {
   "t": "{label} Filtre seçenekleri",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "{label} is already in the list.": {
+  "t": "{label} Zaten listede.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{label} result": {
   "t": "{label} Sonuç",
@@ -1324,6 +1366,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "{length} feature(s) selected, but none have mailing data: likely confidential records. Nothing to export.": {
+  "t": "{length} (s) seçilmiş, ancak hiçbir şey posta verileri yok: muhtemelen gizli kayıtlar. İhracat için hiçbir şey yok.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{length} features highlighted with enhanced visualization": {
   "t": "{length} Geliştirilen görselizasyon ile vurgulanan özellikler",
@@ -1684,6 +1732,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "{pipes} pipes, {valves} valves": {
+  "t": "{pipes} borular, {valves} valfler",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{point}: click once to record the location of a spot on the map.": {
   "t": "{point}: Haritadaki bir noktanın yerini kaydetmek için bir kez tıklayın.",
@@ -2189,6 +2243,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "{valves} valves to close, {pipes} pipes out of water": {
+  "t": "{valves} Yakınlara, {pipes} Suyun dışında borular",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "{visibilityRange}: sets how far in or out you must be zoomed before the layer draws.": {
   "t": "{visibilityRange}: Katman çizmeden önce ne kadar uzağa yaklaşmalısın.",
   "src": "libretranslate",
@@ -2639,11 +2699,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "123 Main Street": {
+  "t": "123 Main Street",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "1¾\" × ½\" — 80 return-address labels": {
   "t": "13⁄4\" × 1⁄2\" - 80 geri dönüş etiket",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "1¾\" × ½\", 80 return-address labels": {
+  "t": "13⁄4\" × 1⁄2\", 80 geri dönüş etiket",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "14 pt": {
   "t": "14",
@@ -2747,6 +2819,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "2⅝\" × 1\", 30 labels": {
+  "t": "25⁄8\" × 1\", 30 etiket",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "28px": {
   "t": "28px",
   "src": "libretranslate",
@@ -2795,11 +2873,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "3½\" × 5\", 4 shipping labels": {
+  "t": "31⁄2\" × 5\", 4 nakliye etiketleri",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "3⅓\" × 4\" — 6 labels": {
   "t": "31⁄3\" × 4\" - 6 etiket",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "3⅓\" × 4\", 6 labels": {
+  "t": "31⁄3\" × 4\", 6 etiket",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "32-bit Portable Network Graphics (PNG32)": {
   "t": "32-bit Port Grafik (PNG32)",
@@ -2849,17 +2939,35 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "4\" × 1\", 20 labels": {
+  "t": "4\" × 1\", 20 etiket",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "4\" × 1⅓\" — 14 labels": {
   "t": "4\" × 11⁄3\" - 14 etiket",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "4\" × 1⅓\", 14 labels": {
+  "t": "4\" × 11⁄3\", 14 etiket",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "4\" × 2\" — 10 labels": {
   "t": "4\" × 2\" - 10 etiket",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "4\" × 2\", 10 labels": {
+  "t": "4\" × 2\", 10 etiket",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "40px": {
   "t": "40px",
@@ -2987,6 +3095,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "8\" × 10\", 1 full-sheet label": {
+  "t": "8\" × 10\", 1 full-form etiketi etiketi",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "8mm": {
   "t": "8mm",
   "src": "libretranslate",
@@ -3047,6 +3161,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "A barrier is a spot the trace cannot pass, such as a valve you already know is closed.": {
+  "t": "Bir bariyer, izlerinin geçemeyeceği bir noktadır, bildiğiniz bir kapak kapalıdır.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "A basemap could not be loaded for comparison: choose another basemap, or close compare and open it again.": {
   "t": "Bir bazmap karşılaştırma için yüklenemez: başka bir bazmap veya yakın karşılaştırma seçin ve tekrar açın.",
   "src": "libretranslate",
@@ -3076,6 +3196,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-11-23"
+ },
+ "A calculated field shows the result of a formula for each record, such as one field divided by another. Put field names in curly braces and use + - * / and brackets. You can also use round, abs, min, max, floor, ceil and sqrt. For a percent, multiply by 100 and set Number format to Percent. To remove a calculated field, clear its checkbox. Example:": {
+  "t": "Hesaplanan bir alan, her kayıt için bir formülün sonucunu gösterir, örneğin bir alan başka tarafından bölünmüştür. Jeoloji isimlerinin eğriliği ve kullanımı + - * / ve braketler. Ayrıca yuvarlak, abs, min, max, kat, ceil ve sqrt kullanabilirsiniz. Yüzde 100 oranında çoğalır ve Percent'a Sayı format koyar. Hesaplanmış bir alanı kaldırmak için, çek kutusunu açıklayın. Örnek: Örnek:",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "a camera with the number of pictures": {
   "t": "Resimlerin sayısı ile bir kamera",
@@ -3233,6 +3359,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "A layer in the map": {
+  "t": "Haritada bir tabaka",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "A layer inside a group shows only when the group is on too. If a ticked layer is missing from the map, check its group.": {
   "t": "Bir grup içinde bir tabaka sadece grup da olduğunda gösterir. Bir kenetlenmiş tabaka haritadan eksikse, grubunu kontrol edin.",
   "src": "libretranslate",
@@ -3304,6 +3436,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "A layer that is not in the map": {
+  "t": "Haritada olmayan bir tabaka",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "A layer with a start and an end date shows while the slider is inside that span.": {
   "t": "Bir başlangıç ve son tarih şovları olan bir katman, kaydırıcı bu sıradadır.",
@@ -3383,6 +3521,12 @@
   "reviewed": false,
   "added": "2026-11-30"
  },
+ "A message says an address layer could not be loaded: the layer this widget reads did not answer. Reload the page and try again.": {
+  "t": "Bir mesaj, bir adres katmanının yüklenmediğini söylüyor: bu widget'ın okumadığı katman cevap vermedi. Sayfayı yeniden yükleyin ve tekrar deneyin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "A message says the map's spatial reference cannot be converted: this widget reads Web Mercator, WGS84, UTM and Colorado State Plane maps. Ask whoever built this app about the map's coordinate system.": {
   "t": "Bir mesaj, haritanın uzaysal referansının dönüştürülemeyeceğini söylüyor: Bu widget Web Mercator, WGS84, UTM ve Colorado State Plane haritalarını okur. Haritanın koordinat sistemi hakkında bu uygulamayı kimin inşa ettiğini sorun.",
   "src": "libretranslate",
@@ -3448,6 +3592,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "A pump sits inside this section. Turn the pump off as well as closing these valves.": {
+  "t": "Bir pompa bu bölümde oturuyor. Bu valfleri kapatmanın yanı sıra pompayı kapatın.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "A red message says the Tickets layer was not found: the layer title in the settings does not match the web map. Check spelling and capitalization.": {
   "t": "Kırmızı bir mesaj, Bilet katmanının bulunamadığını söylüyor: ayarlardaki tabaka adı web haritasıyla eşleşmez. Büyüyü ve sermayelendirmeyi kontrol edin.",
@@ -3574,6 +3724,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "A starting point is where the trace begins. Add as many as you need.": {
+  "t": "Bir başlangıç noktası, izlerinin başladığı yerdir. İhtiyacınız olduğu kadar çok ekleyin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "A Story chapters section in the widget: capture the date, view, layers and basemap, write text and notes, then copy the XML into these settings.": {
   "t": "Widget'daki bir hikaye bölümü: tarih, görüş, tabakalar ve bazmap yakalamak, metin yazmak ve notlar yazmak, sonra XMLleri bu ayarlara kopyalayın.",
@@ -3995,6 +4151,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Add at least one starting point.": {
+  "t": "En az bir başlangıç noktası ekleyin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Add barriers for the trace.": {
+  "t": "İz için engelleri ekleyin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Add basemap": {
   "t": "Add basemap",
   "src": "libretranslate",
@@ -4018,6 +4186,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Add calculated field": {
+  "t": "Hesaplanmış alan ekleyin",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Add chapter": {
   "t": "Bölüm Ekle",
@@ -4337,6 +4511,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Add point": {
+  "t": "Add point",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Add Popup Override": {
   "t": "Add Popup Override",
   "src": "libretranslate",
@@ -4390,6 +4570,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Add starting points for the trace.": {
+  "t": "İz için başlangıç noktaları ekleyin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Add supplementary text, contact info, links, or action buttons specific to this data layer.": {
   "t": "Tamamlayıcı metin ekleyin, iletişim bilgileri, linkler veya bu veri katmanına özel aksiyon düğmeleri ekleyin.",
@@ -4492,6 +4678,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Added {label}.": {
+  "t": "Eklenen eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş ek eklendi {label}.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Added {name} under your layers.": {
   "t": "Eklenen eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş eklenmiş ek eklendi {name} tabakalarınız altında.",
@@ -4642,6 +4834,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Address 2 (unit, suite)": {
+  "t": "Adres 2 (unit, süit)",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Address check table": {
   "t": "Adres check table",
@@ -5759,6 +5957,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "An address layer could not be loaded. Ask the person who built this app to check the layer in the widget settings.": {
+  "t": "Bir adres katmanı yüklenmedi. Bu uygulamayı penceredeki katmanı kontrol etmek için inşa eden kişiye sorun.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "An address right on the edge of an area still matches. The widget looks a short distance around the point.": {
   "t": "Bir alanın kenarında doğru bir adres hala maçları. Widget noktanın etrafında kısa bir mesafe görünüyor.",
   "src": "libretranslate",
@@ -5908,6 +6112,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Anytown, ST 12345": {
+  "t": "Anytown, ST 12345",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Apartment, suite, unit, etc. (optional)": {
   "t": "Daire, süit, birim, vs. (optional)",
@@ -7157,6 +7367,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Barrier": {
+  "t": "bariyer",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Barriers ({count})": {
+  "t": "bariyerler{count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Base": {
   "t": "Base Base",
   "src": "libretranslate",
@@ -8153,6 +8375,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Calculated field": {
+  "t": "Hesaplama alanı",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Calculating...": {
   "t": "Hesaplama...",
   "src": "libretranslate",
@@ -8926,6 +9154,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Check the result against what you know in the field before closing anything.": {
+  "t": "Her şeyi kapatmadan önce alanda bildiğiniz şeye karşı sonucu kontrol edin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Check the result template:": {
   "t": "Sonuç şablonu kontrol edin:",
@@ -9893,6 +10127,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Clear results": {
+  "t": "Net sonuçlar",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Clear results and start new search": {
   "t": "Clear results and start new search",
   "src": "libretranslate",
@@ -10144,6 +10384,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Click a pipe or valve on the map.": {
+  "t": "Haritada bir boru veya valf tıklayın.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Click a result to move the map to it and open its details.": {
   "t": "Haritayı ona taşımak ve ayrıntıları açmak için bir sonuç tıklayın.",
@@ -10420,6 +10666,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-26"
+ },
+ "Click Print labels to open the sheet in a new tab with the print dialog ready.": {
+  "t": "Sayfayı yeni bir sekmede baskı ile açmak için tıklayın.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Click Print to open the sheet in a new tab with the print dialog ready.": {
   "t": "Sayfayı yeni bir sekmede baskı diyalogu hazırla açmak için tıklayın.",
@@ -10846,6 +11098,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "Clicking right on a valve picks the valve. Clicking anywhere else on a pipe picks the pipe.": {
+  "t": "Bir valf üzerinde sağ tıklayın valfi alır. Bir boruda başka bir yere tıklayarak boruyu alır.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Clicking the basemap with the check mark applies that same basemap again.": {
   "t": "Basmap'ı kontrol işareti ile tıklayın, yine aynı tabanmap'u uygular.",
@@ -12083,6 +12341,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "Connected up to valves": {
+  "t": "Bağırmaya Bağlı",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Connected. {total} active in the table, {shown} would show in this app right now.": {
   "t": "Bağlanmış. {total} Masada aktif, {shown} Şu anda bu uygulamada gösterecektir.",
   "src": "libretranslate",
@@ -12166,6 +12430,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Contacting service...": {
+  "t": "İletişim hizmeti...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Container Type": {
   "t": "Konteyner Türü",
@@ -12743,6 +13013,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Copy list": {
+  "t": "Kopya listesi",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Copy log": {
   "t": "Kopya Girişi",
   "src": "libretranslate",
@@ -12893,6 +13169,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Could not connect to the selected map. The map may still be loading. Please wait and try again.": {
+  "t": "Seçilen haritaya bağlanmayabilir. Harita hala yükleme olabilir. Lütfen bekleyin ve tekrar deneyin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Could not copy the link": {
   "t": "Bağlantıyı kopyalayamaz",
   "src": "libretranslate",
@@ -13018,6 +13300,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-11-30"
+ },
+ "Could not read this layer. Check the URL and that you can open it in a browser.": {
+  "t": "Bu tabakayı okumayabilir. URL'yi kontrol edin ve bir tarayıcıda açabilirsiniz.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Could not read widgets from app config.": {
   "t": "Widgets'ı uygulama yapılandırmasından okuyamayabilir.",
@@ -13768,6 +14056,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Data added to this app": {
+  "t": "Veri bu uygulamaya eklendi",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Data Font Size": {
   "t": "Data Font Boyut",
@@ -15701,6 +15995,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Done adding": {
+  "t": "Done add",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Donut Chart": {
   "t": "Donut Chart",
   "src": "libretranslate",
@@ -17033,6 +17333,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Each point shows on the map: green for a starting point, red for a barrier. Remove one with the X beside it in the list.": {
+  "t": "Her nokta haritada gösteriyor: bir başlangıç noktası için yeşil, bir bariyer için kırmızı. Listedeki X ile bir tane çıkarın.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Each result opens the popup already configured on its layer. For": {
   "t": "Her sonuç, popup'u zaten katmanında yapılandırır. For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For For",
   "src": "libretranslate",
@@ -18275,6 +18581,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "Enter a URL first.": {
+  "t": "İlk önce bir URL girin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Enter a URL or select a data source": {
   "t": "Bir URL girin veya bir veri kaynağı seçin",
   "src": "libretranslate",
@@ -18509,6 +18821,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Enter the URL of one layer. It ends with a layer number, for example /FeatureServer/0.": {
+  "t": "Bir tabakanın URL'sini girin. Örneğin /WorkServer/0 bir katman numarası ile biter.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Enter the Well-Known ID (EPSG code) for your coordinate system. Examples: 2180 (Poland ETRS89), 25832 (Germany ETRS89 UTM32), 27700 (UK OSGB 1936).": {
   "t": "koordinat sisteminiz için Well-bilgin ID (EPSG kodu) girin. Örnekler: 2180 (Poland ETRS89), 25832 (Almanya ETRS89 UTM32), 27700 (UK OSGB 1936).",
   "src": "libretranslate",
@@ -18712,6 +19030,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Error: {detail}": {
+  "t": "Hata: {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Error: {err}": {
   "t": "Hata: {err}",
@@ -18928,6 +19252,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Every trace type is turned off in the widget settings.": {
+  "t": "Her iz türü widget ayarlarında kapatılır.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Everyone in the organization": {
   "t": "Organizasyonda herkes",
@@ -19516,6 +19846,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Export failed: {detail}": {
+  "t": "İhracat başarısız oldu: {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Export failed: {value1}": {
   "t": "İhracat başarısız oldu: {value1}",
@@ -20279,6 +20615,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Features found": {
+  "t": "Özellikler bulundu",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Features found: {features}. Layers: {layers}. Click an item to view details.": {
   "t": "Özellikler bulundu: {features}Katmanlar: {layers}. Ayrıntıları görüntülemek için bir öğeye tıklayın.",
   "src": "libretranslate",
@@ -21023,6 +21365,24 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Finds every pipe and point joined to the starting points.": {
+  "t": "Her boruyu bulun ve başlangıç noktalarına katılın.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Finds the valves that shut off the starting points and the pipes that lose water.": {
+  "t": "Başlangıç noktaları ve suyu kaybeden boruları kapatan valfleri bulun.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Finds what is joined to the starting points, stopping at the nearest valves.": {
+  "t": "Başlangıç noktalarına ne katıldığını öğrenin, en yakın kapaklarda durun.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Finish": {
   "t": "Sonunda bitirin",
   "src": "libretranslate",
@@ -21707,6 +22067,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "For the Record selection changes trigger. When this is on, the report covers every selected feature together: the layer they were selected from lists exactly those features, and every other layer is searched with their combined shape. When it is off, the report is made at the first selected feature only.": {
+  "t": "Rekor seçim değişiklikleri tetiklenir. Bu olduğunda, rapor her seçilmiş özelliği birlikte kapsar: tam olarak bu özellikler listelerden seçilmiş olan katmanlar ve diğer her katman birlikte aradıkları şekilde araştırılır. Bu bittiğinde, rapor sadece ilk seçilmiş özellikte yapılır.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "for this view. The map widget selection will NOT be changed.": {
   "t": "Bu görüş için. Harita widget seçimi değiştirilemez.",
   "src": "libretranslate",
@@ -21808,6 +22174,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Formula": {
+  "t": "Formula Formula Formula Formula",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Forward": {
   "t": "İleri",
@@ -22252,6 +22624,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Geocoder reachable.": {
+  "t": "Geocoder ulaşılabilir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Geocoder URL": {
   "t": "Geocoder URL",
@@ -24851,6 +25229,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Import failed: {detail}": {
+  "t": "İthalat başarısız oldu: {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Import failed: {value1}": {
   "t": "İthalat başarısız oldu: {value1}",
   "src": "libretranslate",
@@ -25475,6 +25859,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Inputs": {
+  "t": "Girişler",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Insert (always add new)": {
   "t": "Ekle (always add new)",
   "src": "libretranslate",
@@ -25721,6 +26111,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Irrigation water is under pressure and can come from more than one side. The tool checks every side, so a valve only makes the list when water can still reach it.": {
+  "t": "Irrigation su baskı altında ve bir taraftan gelebilir. Aracın her tarafını kontrol eder, bu yüzden bir valf sadece suya ulaşabileceği zaman listeyi yapar.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "is empty": {
   "t": "Boşluk boş",
   "src": "libretranslate",
@@ -25750,6 +26146,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "it is not a Mailing Labels settings file.": {
+  "t": "Mailing Tags dosyası değil.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "It picks up a parcel you clicked, features chosen in a Select, Table or Query widget, and shapes an app has drawn on the map.": {
   "t": "Tıkladığınız bir parsel alır, bir Select, Table veya Query widget'da seçilen özellikler ve haritada bir uygulama şekillendirir.",
@@ -26957,6 +27359,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Layer source": {
+  "t": "Katman kaynağı",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Layer title": {
   "t": "Katman adı",
   "src": "libretranslate",
@@ -27022,6 +27430,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Layer: {layer}": {
+  "t": "Katman: {layer}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Layers": {
   "t": "Katmanlar",
@@ -28049,6 +28463,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "List copied.": {
+  "t": "Liste kopyalandı.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "List view style": {
   "t": "Listesi",
   "src": "libretranslate",
@@ -28498,6 +28918,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Loading the data list...": {
+  "t": "Veri listesini yükleyin...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Loading updates…": {
   "t": "Yükleniyor...",
@@ -31361,6 +31787,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Nearby valves already cut off by the others: {count}": {
+  "t": "Yakın zamanda valfler zaten başkaları tarafından kesildi: {count}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Need at least 3 points for a polygon": {
   "t": "Polygon için en az 3 puana ihtiyaç var",
   "src": "libretranslate",
@@ -32081,6 +32513,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "No layers found in the selected map.": {
+  "t": "Seçilen haritada bulunan tabakalar yok.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "No layers in this section": {
   "t": "Bu bölümde hiçbir tabaka yok",
   "src": "libretranslate",
@@ -32417,6 +32855,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "No pump layer is set, so the list holds every valve around the starting points.": {
+  "t": "Hiçbir pompa tabakası belirlenmiyor, bu yüzden liste başlangıç noktaları etrafında her valf tutar.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "No rating": {
   "t": "Hiçbir Puan",
   "src": "libretranslate",
@@ -32633,6 +33077,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "No valve sits between these pipes and the pump. Shut them off at the pump.": {
+  "t": "Hiçbir valf bu borular ve pompa arasında oturmuyor. Onları pompada kapat.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "No valves were found around these pipes.": {
+  "t": "Bu boruların etrafında hiç valf bulunamadı.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "No visible snappable layers found.": {
   "t": "Görülemez tabakalar bulunamadı.",
   "src": "libretranslate",
@@ -32788,6 +33244,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Not a field in this layer: {names}": {
+  "t": "Bu katmanda bir alan değil: {names}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Not available while Map only is on: layout elements are skipped.": {
   "t": "Map sadece devam ederken mevcut değil: düzeni elemanları atılır.",
@@ -32969,6 +33431,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Nothing found there. Zoom in and click right on a pipe or valve.": {
+  "t": "Orada hiçbir şey yoktu. Bir boru veya valf üzerinde doğru tıklayın.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Nothing happened after I clicked a card: wait for the blue bar to finish. If the map still does not move, reload the page and try once more.": {
   "t": "Bir kart tıkladıktan sonra hiçbir şey olmadı: bitirmek için mavi bar bekleyin. Harita hala hareket etmiyorsa, sayfayı yeniden yükleyin ve bir kez daha deneyin.",
   "src": "libretranslate",
@@ -33016,6 +33484,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Nothing in this guide matches that word.": {
+  "t": "Bu kılavuzda hiçbir şey bu kelimeyi eşleşmez.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Nothing is found where you know a feature is: the click landed just off the edge. Zoom in and click again, nearer the middle of the feature.": {
   "t": "Bir özelliği bildiğiniz yerde hiçbir şey bulunamadı: tıklama sadece kenardan indi. Zoom tekrar tıklayın, özelliğin ortasına yakın.",
@@ -33298,6 +33772,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "of {total}": {
+  "t": "Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of Of {total}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "off": {
   "t": "kapalı",
@@ -34595,6 +35075,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Other points": {
+  "t": "Diğer noktalar",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Other ways to look up a place": {
   "t": "Bir yere bakmak için diğer yollar",
   "src": "libretranslate",
@@ -34606,6 +35092,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Out of water": {
+  "t": "Su dışında",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Outline": {
   "t": "Outline",
@@ -35933,6 +36425,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Pick a trace type, add a starting point on the map, then press Run.": {
+  "t": "Bir iz tipi seçin, haritada bir başlangıç noktası ekleyin, sonra basın Run.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Pick a traverse point on the map to hold fixed while rotating or scaling": {
   "t": "Döndükten sonra sabit tutmak veya ölçeklendirmek için haritada bir traverse noktası seçin",
   "src": "libretranslate",
@@ -36142,6 +36640,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Pipes": {
+  "t": "Pipes",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Pixel tolerance used when selecting existing parcel lines to edit": {
   "t": "Pixel tolerans, mevcut parsel hatları seçmek için kullanılır",
@@ -37235,6 +37739,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Press \"{reset}\" to clear all points and start over.": {
+  "t": "Basın \"{reset}\"Bütün noktaları temizlemek ve baştan başlamak.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Press \"{run}\".": {
+  "t": "Basın \"{run}\".",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Press / anywhere in the widget to jump to the search box. Escape clears it.": {
   "t": "Basın / arama kutusuna atlamak için widget'da herhangi bir yerde. Kaçış bunu açıklar.",
   "src": "libretranslate",
@@ -38069,6 +38585,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Pumps": {
+  "t": "Pompalar",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Punjabi (ਪੰਜਾਬੀ)": {
   "t": "Punjabi (ਪੰਜਾਬੀ)",
   "src": "libretranslate",
@@ -38501,6 +39023,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Reading the layer...": {
+  "t": "Katmanı okumak...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Reading the map for dated layers...": {
   "t": "Tarihi katmanlar için haritayı okumak...",
   "src": "libretranslate",
@@ -38512,6 +39040,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Reading the network...": {
+  "t": "Ağ okumak...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Reading the numbers": {
   "t": "Sayıları okumak",
@@ -38531,11 +39065,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Reading the result": {
+  "t": "Sonuç oku",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Reading the results": {
   "t": "Sonuçları okumak",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Reading the selection...": {
+  "t": "Seçimleri okumak...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Reading values…": {
   "t": "Okuma değerleri...",
@@ -39046,6 +39592,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Remove {label}": {
+  "t": "Kaldırın {label}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Remove {layerTitle}": {
   "t": "Kaldırın {layerTitle}",
@@ -39575,6 +40127,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Report on the whole selection": {
+  "t": "Bütün seçim Raporu",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Report Options": {
   "t": "Rapor Seçenekleri",
   "src": "libretranslate",
@@ -39863,6 +40421,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "REST service URL": {
+  "t": "REST servisi URL",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "REST Service URL": {
   "t": "REST Servis URL",
   "src": "libretranslate",
@@ -39970,6 +40534,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Results cleared.": {
+  "t": "Sonuçlar temizlendi.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Results found:": {
   "t": "Sonuçlar bulundu:",
@@ -40469,6 +41039,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Run": {
+  "t": "Run Run Run",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Run a trace to see results here.": {
+  "t": "Burada sonuçları görmek için bir iz çalıştırın.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Run Check data before every load. It is quick, and it catches most of the trouble.": {
   "t": "Her yükten önce verileri kontrol edin. Hızlı ve çoğu sorunu yakalar.",
   "src": "libretranslate",
@@ -40498,6 +41080,18 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "sample data": {
+  "t": "Örnek veriler",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Sample Recipient": {
+  "t": "Örnek Recipient",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Samples": {
   "t": "Örnekler Örnekler",
@@ -40636,6 +41230,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.": {
+  "t": "Kaydet, hedef tabakaların yüklenmediğini söylüyor: katmanlar kuruldu, ancak uygulama onları açamadı. Kayıt ettiğinizi kontrol edin ve onları düzenlemenize izin verilir, sonra tekrar deneyin. Eğer devam ederse, uygulama sahibine söyleyin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Save Settings": {
   "t": "Kaydet Ayarlar",
@@ -41417,6 +42017,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Search this guide": {
+  "t": "Bu kılavuzu arayın",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Search tickets": {
   "t": "Arama biletleri",
   "src": "libretranslate",
@@ -41987,6 +42593,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Select at least one trace type.": {
+  "t": "En az bir iz tipi seçin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Select by:": {
   "t": "Select by:",
   "src": "libretranslate",
@@ -42365,6 +42977,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Select traces": {
+  "t": "Takipleri seçin",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Select which field contains {fieldType} data": {
   "t": "Hangi alanı seçin {fieldType} Data data data data data data",
   "src": "libretranslate",
@@ -42418,6 +43036,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Selected feature": {
+  "t": "Seçilen özellik",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Selected features": {
   "t": "Seçilen özellikler",
@@ -42568,6 +43192,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Selection of {count} features": {
+  "t": "Seçim seçimi {count} Özellikler Özellikler Özellikler",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Selection operations": {
   "t": "Seçici işlemler",
@@ -43073,6 +43703,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Settings exported to {file}.": {
+  "t": "Ayarları ihraç etmek için ihraç edilen ayarlar {file}.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Settings file": {
   "t": "Ayarlar dosyası",
   "src": "libretranslate",
@@ -43102,6 +43738,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Settings imported successfully.": {
+  "t": "Ayarlar başarıyla ithal edildi.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Settings imported. Remember to save the widget.": {
   "t": "Trendler ithal edildi. widget'ı kurtarmak için unutmayın.",
@@ -45917,6 +46559,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Start at label number, 1 to {total}": {
+  "t": "Etiket numarasına başlayın, 1 to {total}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Start collapsed when the app loads": {
   "t": "Uygulama yükleri ne zaman çöktürün",
   "src": "libretranslate",
@@ -45934,6 +46582,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Start here": {
+  "t": "Buraya başlayın",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Start here: three steps": {
   "t": "Buraya başlayın: Üç adım",
@@ -45988,6 +46642,24 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Starting point": {
+  "t": "Başlangıç",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Starting points ({count})": {
+  "t": "Başlangıç noktaları (İngilizce).{count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Starting points and barriers": {
+  "t": "Noktalar ve engeller",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "starts with": {
   "t": "start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with start with",
@@ -48161,6 +48833,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "the file could not be read.": {
+  "t": "Dosya okuyamazdı.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The file is a PDF unless you change it: open Advanced options and pick a Format under Output. PDF is the safe choice for anything you plan to print on paper.": {
   "t": "Dosya bunu değiştirmediğiniz sürece PDF: açık Gelişmiş seçenekler ve Çıktı altında bir Biçim seçin. PDF, kağıt üzerinde baskı yapmak için planladığınız her şey için güvenli bir seçimdir.",
   "src": "libretranslate",
@@ -48172,6 +48850,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-11-23"
+ },
+ "the file is not valid XML.": {
+  "t": "Dosya geçerli XML değildir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "The file lands in your downloads folder, named after your file with the date and time.": {
   "t": "İndirme klasörünüzdeki dosya topraklar, tarih ve zaman ile dosyanızdan sonra adlandırılır.",
@@ -48359,6 +49043,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The list could not be copied. Select the text and copy it by hand.": {
+  "t": "Liste kopyalanamazdı. metni seçin ve el ile kopyalayın.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The list is empty and it was not before: browsing data was cleared, or this is a different browser or computer.": {
   "t": "Liste boş ve daha önce değildi: Veriler temizlendi veya bu farklı bir tarayıcı veya bilgisayar.",
   "src": "libretranslate",
@@ -48473,6 +49163,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The map shows no pump joined to the starting points, so the list holds every valve around them. The pipe data may have a gap.": {
+  "t": "Harita, başlangıç noktalarına hiçbir pompa katılmadığını gösteriyor, bu yüzden liste etraflarında her valf tutar. Boru verileri bir boşluk olabilir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The map view did not finish loading.": {
   "t": "Harita görüşü yüklemeyi bitirmedi.",
   "src": "libretranslate",
@@ -48539,6 +49235,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The network could not be read. {detail}": {
+  "t": "Ağ okumayabilirdi. {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "The network has {count} edited areas that still need validating. Results near them may be out of date.": {
+  "t": "Ağa sahip {count} Hala doğrulamaya ihtiyaç duyan düzenli alanlar. Yakın olan sonuçlar tarih dışında olabilir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The new layer appears at the top of the list. Use its three-dot menu to change its symbol or remove it.": {
   "t": "Yeni katman listenin başında görünür. Onun sembolünü değiştirmek veya kaldırmak için üç katlı menüyü kullanın.",
   "src": "libretranslate",
@@ -48592,6 +49300,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "The panel switches to \"{results}\". The result is also colored on the map.": {
+  "t": "Panel \"The Panel Move to \"{results}\". Sonuç haritada da renklidir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "The parcel polygon is built from the Boundary Lines only, then saved with the name, description, and stated area. If no line is marked Boundary Line, no polygon is created.": {
   "t": "Parcel poligon sadece Boundary Lines'dan inşa edilir, sonra isim, açıklama ve belirtilen alan ile kurtarılır. Hiçbir çizgi işaretli Boundary Line ise, poligon yok.",
@@ -48887,6 +49601,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The selected feature has no mailing data: likely a confidential record. Nothing to export.": {
+  "t": "Seçilen özelliğin posta verileri yoktur: muhtemelen gizli bir kayıt. İhracat için hiçbir şey yok.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "The selected feature has no mailing data: likely a confidential record. Nothing to print.": {
+  "t": "Seçilen özelliğin posta verileri yoktur: muhtemelen gizli bir kayıt. Baskı yapmak için hiçbir şey yok.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The selected file could not be read.": {
   "t": "Seçilen dosya okunamadı.",
   "src": "libretranslate",
@@ -48916,6 +49642,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-26"
+ },
+ "The service answered with HTTP {status}.": {
+  "t": "Servis HTTP ile cevap verdi {status}.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "the service did not respond in time.": {
   "t": "Hizmet zamanında cevap vermedi.",
@@ -49061,6 +49793,12 @@
   "reviewed": false,
   "added": "2026-10-08"
  },
+ "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.": {
+  "t": "Hedef tabakalar widget ayarlarında ayarlanır ancak yüklenemez. Katmanların hala uygulamada olduğunu kontrol edin, bunları düzenlemek için erişimle imzalandığınız ve tarayıcı konsolu nedeni için.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The text of the menu row. Leave it empty to use the name inside the file.": {
   "t": "Menü sırasının metni. Dosyanın içindeki adı kullanmak için boş bırakın.",
   "src": "libretranslate",
@@ -49103,6 +49841,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The trace did not finish. {detail}": {
+  "t": "izlerini bitirmedi. {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The trash is empty.": {
   "t": "Çöp boş.",
   "src": "libretranslate",
@@ -49126,6 +49870,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "The URL responded but does not look like a GeocodeServer.": {
+  "t": "URL yanıt verdi ama bir GeocodeServer gibi görünmüyor.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "The URL returned a web page, not a font - on GitHub, use the Raw file URL (raw.githubusercontent.com), not the page URL.": {
   "t": "URL bir web sayfası geri döndü, bir font değil - GitHub'da, Raw dosyasını URL'yi kullanın (raw.githubusercontent.com), sayfa değil.",
@@ -49601,6 +50351,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "This data has no service URL, so it cannot be used here. Pick a feature layer that comes from a service.": {
+  "t": "Bu veriler URL servisi yok, bu yüzden burada kullanılamaz. Bir hizmetten gelen bir özellik katmanı seçin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "this device’s memory limit": {
   "t": "Bu cihazın hafıza limiti",
   "src": "libretranslate",
@@ -49648,6 +50404,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-26"
+ },
+ "This formula cannot be read. Check the brackets, the operators and the curly braces around field names.": {
+  "t": "Bu formül okunamaz. Paragrafları kontrol edin, operatörler ve saha isimleri etrafında eğrili parantezler.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "This guide follows the app: it only describes the buttons this app is showing you.": {
   "t": "Bu kılavuz uygulamayı takip eder: bu uygulamanın size gösterdiği düğmeleri sadece açıklar.",
@@ -49793,11 +50555,35 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "This tool follows how the pipes are joined and answers questions like which valves to close. Pick a topic below.": {
+  "t": "Bu araç, boruların nasıl katıldığını ve hangi valflerin kapatılması gibi soruları takip eder. Aşağıdaki bir konu seçin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "This tool is not joined to a map. The app owner needs to pick a map in the widget settings.": {
+  "t": "Bu araç bir haritaya katılmaz. Uygulama sahibinin widget ayarlarında bir harita seçmesi gerekir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "This tool is not set up yet. The app owner needs to add the service address in the widget settings.": {
+  "t": "Bu araç henüz kurulmıyor. Uygulama sahibinin widget ayarlarında hizmet adresini eklemesi gerekir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "This URL is not a geocode service Experience Builder can read.": {
   "t": "Bu URL bir geocode servisi Deneyimi Builder okumayabilir.",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "This URL is not a single feature layer.": {
+  "t": "Bu URL tek bir özellik katmanı değildir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "This widget allows you to create printable mailing labels from feature layer data in your map.": {
   "t": "Bu widget, haritanızda özel katman verilerinden baskılanabilir posta etiketleri oluşturmanıza olanak sağlar.",
@@ -50861,6 +51647,54 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "Trace finished. See the Results tab.": {
+  "t": "Trace bitti. Sonuçlar sekmesini görün.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace Network": {
+  "t": "Trace Network",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace result pipes": {
+  "t": "Trace result borular",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace result valves": {
+  "t": "Ayıklar",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace starting points and barriers": {
+  "t": "Trace başlangıç noktaları ve engeller",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace types": {
+  "t": "Trace türleri",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace types ({count})": {
+  "t": "Trace türleri ({count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Tracing...": {
+  "t": "Tracing...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Trailing": {
   "t": "Trailing",
   "src": "libretranslate",
@@ -51508,6 +52342,18 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Under \"{starts}\", press \"{add}\" and click the pipe or valve on the map.": {
+  "t": "Altında \"{starts}\", basın \"{add}\" ve haritada boru veya valf tıklayın.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Under \"{types}\", pick what you want to know.": {
+  "t": "Altında \"{types}\", bilmek istediğiniz şeyi seçin.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Under {advanced}, {section} decides how much of the map lands on the page.": {
   "t": "Altında {advanced}, {section} Sayfadaki harita topraklarının ne kadarına karar verir.",
@@ -52295,6 +53141,12 @@
   "reviewed": false,
   "added": "2026-11-30"
  },
+ "Use a feature layer without adding it to the map. Pick it from the data added to this app, or paste its REST URL. Selected features are still outlined on the map.": {
+  "t": "Haritaya eklemeden bir özellik katmanı kullanın. Bu uygulamaya eklenen verilerden alın veya REST URL'sini yapıştırın. Seçilmiş özellikler hala haritada belirtilmiştir.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Use a label for a scalar row expression. Leave the label blank when the Arcade returns a full Popup Element dictionary, such as { type: 'text', text: content }. Full popup expressions replace the automatically generated attribute rows.": {
   "t": "Ölçekli sıra ifadesi için bir etiket kullanın. Arcade tam bir Popup Element sözlük döndürürken etiket boş bırakın, örneğin { tipi: 'text', text: content> Full popup ifadeleri otomatik olarak üretilen özellikler sıralarını değiştirir.",
   "src": "libretranslate",
@@ -52858,6 +53710,42 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Valve": {
+  "t": "Valve",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valve to close": {
+  "t": "Valve yakın",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves": {
+  "t": "Valves",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves ({count})": {
+  "t": "valfler ({count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves to close": {
+  "t": "Valves to close",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves to close ({count})": {
+  "t": "valfler yakınına ({count})",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "var(--calcite-color-status-danger, #d83020)": {
   "t": "Var(-calcite-color-status-danger, #d83020)",
@@ -54670,6 +55558,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "You can pick more than one. Each one gets its own result.": {
+  "t": "Birden fazla seçebilirsiniz. Her biri kendi sonucunu alır.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "You can right click on top of your own markers and notes; the menu works there too.": {
   "t": "Kendi işaretlerinizi ve notlarınızın üstüne doğru tıklayabilirsiniz; menü de orada çalışır.",

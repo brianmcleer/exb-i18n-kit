@@ -287,6 +287,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "\"{name}\" is for repairs. It lists the valves that shut off your starting points and shows the pipes that lose water.": {
+  "t": "·{name}\"은 수리입니다. 그것은 당신의 시작점 차단 밸브를 나열하고 물을 잃는 파이프를 보여줍니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "\"{name}\" is greyed out: the widget has no map to click, or the map is still loading. Type the address instead.": {
   "t": "·{name}\"은 밖으로 회색 : 위젯은 클릭 할지도가 없습니다, 또는지도는 여전히로드됩니다. 대신 주소를 입력합니다.",
   "src": "libretranslate",
@@ -304,6 +310,18 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "\"{name}\" shows everything joined to your starting points. A part that does not light up is not joined in the map data, which is often a small gap worth reporting.": {
+  "t": "·{name}\"당신의 출발점에 모든 것을 보여줍니다. 표시되지 않는 부분이지도 데이터에 가입되지 않습니다, 이는 종종 작은 차이의 보고.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "\"{name}\" shows only the part between the nearest valves.": {
+  "t": "·{name}\"는 가장 가까운 밸브의 일부만 보여줍니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "\"All\" placeholder": {
   "t": "\"모든\"주저",
@@ -611,6 +629,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "{beforeCount} feature(s) selected, but none have mailing data: likely confidential records. Nothing to print.": {
+  "t": "{beforeCount} 기능(s) 선택, 하지만 아무도 메일링 데이터: 가능성이 기밀 레코드. 인쇄 할 수 없습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "{browser} cannot write to a folder directly, so sharing works by reading the folder and downloading saves into it.": {
   "t": "{browser} 폴더에 직접 쓸 수 없으므로 폴더를 읽고 저장하여 작동합니다.",
   "src": "libretranslate",
@@ -874,6 +898,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "{count} selected": {
+  "t": "{count} 선택하기",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{count} text graphics cleared": {
   "t": "{count} 텍스트 그래픽 cleared",
@@ -1205,11 +1235,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "{label} field": {
+  "t": "{label} 제품정보",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "{label} filter options": {
   "t": "{label} 필터 옵션",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "{label} is already in the list.": {
+  "t": "{label} 이미 목록에 있습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{label} result": {
   "t": "{label} 이름 *",
@@ -1324,6 +1366,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "{length} feature(s) selected, but none have mailing data: likely confidential records. Nothing to export.": {
+  "t": "{length} 기능(s) 선택, 하지만 아무도 메일링 데이터: 가능성이 기밀 레코드. 수출에 아무것도.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{length} features highlighted with enhanced visualization": {
   "t": "{length} 향상된 시각화로 강조된 기능",
@@ -1684,6 +1732,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "{pipes} pipes, {valves} valves": {
+  "t": "{pipes} 관, {valves} 제품정보",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "{point}: click once to record the location of a spot on the map.": {
   "t": "{point}: 지도의 위치를 기록하려면 한 번 클릭.",
@@ -2189,6 +2243,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "{valves} valves to close, {pipes} pipes out of water": {
+  "t": "{valves} 닫기 밸브, {pipes} 물에서 관",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "{visibilityRange}: sets how far in or out you must be zoomed before the layer draws.": {
   "t": "{visibilityRange}: 레이어 그릴 전에 얼마나 멀리 또는 밖으로 설정해야합니다.",
   "src": "libretranslate",
@@ -2639,11 +2699,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "123 Main Street": {
+  "t": "123 메인 스트리트",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "1¾\" × ½\" — 80 return-address labels": {
   "t": "13⁄4” × 1⁄2” - 80 반품주소 라벨",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "1¾\" × ½\", 80 return-address labels": {
+  "t": "13⁄4” × 1⁄2”, 80 반품주소 라벨",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "14 pt": {
   "t": "14 점",
@@ -2747,6 +2819,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "2⅝\" × 1\", 30 labels": {
+  "t": "25⁄8\" × 1\", 30의 상표",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "28px": {
   "t": "28px ·",
   "src": "libretranslate",
@@ -2795,11 +2873,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "3½\" × 5\", 4 shipping labels": {
+  "t": "31⁄2\" × 5\", 4개의 선박 상표",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "3⅓\" × 4\" — 6 labels": {
   "t": "31⁄3\" × 4\" — 6개의 상표",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "3⅓\" × 4\", 6 labels": {
+  "t": "31⁄3\" × 4\", 6개의 상표",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "32-bit Portable Network Graphics (PNG32)": {
   "t": "32 비트 휴대용 네트워크 그래픽 (PNG32)",
@@ -2849,17 +2939,35 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "4\" × 1\", 20 labels": {
+  "t": "4\" × 1\", 20의 상표",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "4\" × 1⅓\" — 14 labels": {
   "t": "4\" × 11⁄3\" — 14의 상표",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "4\" × 1⅓\", 14 labels": {
+  "t": "4\" × 11⁄3\", 14의 상표",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "4\" × 2\" — 10 labels": {
   "t": "4\" × 2\" — 10의 상표",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "4\" × 2\", 10 labels": {
+  "t": "4\" × 2\", 10의 상표",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "40px": {
   "t": "크기: 40px",
@@ -2987,6 +3095,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "8\" × 10\", 1 full-sheet label": {
+  "t": "8\" × 10\", 1개의 전체 장 상표",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "8mm": {
   "t": "두께: 8mm",
   "src": "libretranslate",
@@ -3047,6 +3161,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "A barrier is a spot the trace cannot pass, such as a valve you already know is closed.": {
+  "t": "장벽은 추적을 통과 할 수 없습니다, 같은 밸브는 이미 닫힙니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "A basemap could not be loaded for comparison: choose another basemap, or close compare and open it again.": {
   "t": "basemap은 비교를 위해 로드되지 않을 수 있습니다. 다른 basemap을 선택하거나, 비교를 닫고 다시 열 수 있습니다.",
   "src": "libretranslate",
@@ -3076,6 +3196,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-11-23"
+ },
+ "A calculated field shows the result of a formula for each record, such as one field divided by another. Put field names in curly braces and use + - * / and brackets. You can also use round, abs, min, max, floor, ceil and sqrt. For a percent, multiply by 100 and set Number format to Percent. To remove a calculated field, clear its checkbox. Example:": {
+  "t": "계산 된 필드는 다른 한 필드와 같은 각 레코드에 대한 공식의 결과를 보여줍니다. curly braces에서 필드 이름을 넣고 + - * / 및 브래킷을 사용합니다. 또한 라운드, abs, min, max, floor, ceil 및 sqrt를 사용할 수 있습니다. 퍼센트에 100 및 설정 번호 형식을 곱합니다. 계산 된 필드를 제거하려면 체크 박스를 취소하십시오. 예:",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "a camera with the number of pictures": {
   "t": "사진의 수를 가진 사진기",
@@ -3233,6 +3359,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "A layer in the map": {
+  "t": "지도의 층",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "A layer inside a group shows only when the group is on too. If a ticked layer is missing from the map, check its group.": {
   "t": "그룹 내부 층은 그룹이 너무있을 때만 보여줍니다. 표시된 레이어가 맵에서 누락되면 그룹을 확인합니다.",
   "src": "libretranslate",
@@ -3304,6 +3436,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "A layer that is not in the map": {
+  "t": "지도에 있지 않은 층",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "A layer with a start and an end date shows while the slider is inside that span.": {
   "t": "시작과 끝 날짜를 가진 층은 슬라이더가 그 경간 안쪽에 있는 동안 보여줍니다.",
@@ -3383,6 +3521,12 @@
   "reviewed": false,
   "added": "2026-11-30"
  },
+ "A message says an address layer could not be loaded: the layer this widget reads did not answer. Reload the page and try again.": {
+  "t": "메시지는 주소 레이어가로드되지 않을 수 있다고 말합니다. 이 위젯은 대답하지 않았다. 페이지를 다시로드하고 다시 시도.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "A message says the map's spatial reference cannot be converted: this widget reads Web Mercator, WGS84, UTM and Colorado State Plane maps. Ask whoever built this app about the map's coordinate system.": {
   "t": "메시지는지도의 공간 참조를 변환 할 수 없습니다 말한다 : 이 위젯은 웹 머서, WGS84, UTM 및 콜로라도 주 비행기 맵을 읽습니다. 지도의 좌표 시스템에 대한이 응용 프로그램을 구축 한 사람.",
   "src": "libretranslate",
@@ -3448,6 +3592,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "A pump sits inside this section. Turn the pump off as well as closing these valves.": {
+  "t": "펌프는 이 단면도 안쪽에 앉습니다. 펌프를 끄고 이러한 밸브를 닫습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "A red message says the Tickets layer was not found: the layer title in the settings does not match the web map. Check spelling and capitalization.": {
   "t": "빨간색 메시지는 티켓 레이어가 발견되지 않았습니다 : 설정의 레이어 제목은 웹 맵과 일치하지 않습니다. 맞춤법 및 자본화 확인.",
@@ -3574,6 +3724,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "A starting point is where the trace begins. Add as many as you need.": {
+  "t": "출발점은 추적이 시작됩니다. 당신이 필요로 한만큼 추가하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "A Story chapters section in the widget: capture the date, view, layers and basemap, write text and notes, then copy the XML into these settings.": {
   "t": "위젯의 스토리 챕터 섹션: 날짜를 캡처, 전망, 레이어 및 기본 맵, 텍스트를 작성하고 노트, 다음 XML을 이러한 설정으로 복사.",
@@ -3995,6 +4151,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Add at least one starting point.": {
+  "t": "적어도 1개의 시작점 추가.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Add barriers for the trace.": {
+  "t": "추적을위한 장벽을 추가합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Add basemap": {
   "t": "Basemap 추가",
   "src": "libretranslate",
@@ -4018,6 +4186,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Add calculated field": {
+  "t": "산출된 분야를 추가하십시오",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Add chapter": {
   "t": "장을 추가",
@@ -4337,6 +4511,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Add point": {
+  "t": "추가 포인트",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Add Popup Override": {
   "t": "팝업 오버라이드 추가",
   "src": "libretranslate",
@@ -4390,6 +4570,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Add starting points for the trace.": {
+  "t": "추적의 시작점 추가.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Add supplementary text, contact info, links, or action buttons specific to this data layer.": {
   "t": "보충 텍스트, 연락처 정보, 링크, 또는이 데이터 계층에 특정 버튼 추가.",
@@ -4492,6 +4678,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Added {label}.": {
+  "t": "지원하다 {label}·",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Added {name} under your layers.": {
   "t": "지원하다 {name} 당신의 층에서.",
@@ -4642,6 +4834,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Address 2 (unit, suite)": {
+  "t": "주소 2 (단위, 스위트)",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Address check table": {
   "t": "본문 바로가기",
@@ -5759,6 +5957,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "An address layer could not be loaded. Ask the person who built this app to check the layer in the widget settings.": {
+  "t": "주소 층은 적재될 수 없었습니다. 이 응용 프로그램을 구축 한 사람이 위젯 설정에서 레이어를 확인합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "An address right on the edge of an area still matches. The widget looks a short distance around the point.": {
   "t": "지역의 가장자리에 오른쪽 주소는 여전히 일치합니다. 위젯은 지점 주변의 짧은 거리를 보인다.",
   "src": "libretranslate",
@@ -5908,6 +6112,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Anytown, ST 12345": {
+  "t": "모든 도시, ST 12345",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Apartment, suite, unit, etc. (optional)": {
   "t": "아파트, 스위트, 유닛 등 (옵션)",
@@ -7157,6 +7367,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Barrier": {
+  "t": "배틀라이트",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Barriers ({count})": {
+  "t": "배리어 (Brains){count}·",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Base": {
   "t": "기본 정보",
   "src": "libretranslate",
@@ -8153,6 +8375,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Calculated field": {
+  "t": "산출된 분야",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Calculating...": {
   "t": "교육 ...",
   "src": "libretranslate",
@@ -8926,6 +9154,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Check the result against what you know in the field before closing anything.": {
+  "t": "당신이 아무것도 폐쇄하기 전에 필드에 대해 결과 확인.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Check the result template:": {
   "t": "결과 템플릿 확인:",
@@ -9893,6 +10127,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Clear results": {
+  "t": "검색 결과",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Clear results and start new search": {
   "t": "명확한 결과 및 새로운 검색 시작",
   "src": "libretranslate",
@@ -10144,6 +10384,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Click a pipe or valve on the map.": {
+  "t": "지도에 파이프 또는 밸브를 클릭합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Click a result to move the map to it and open its details.": {
   "t": "지도를 이동하고 세부 정보를 엽니다.",
@@ -10420,6 +10666,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-26"
+ },
+ "Click Print labels to open the sheet in a new tab with the print dialog ready.": {
+  "t": "인쇄 라벨을 클릭하면 인쇄 대화 상자가 준비된 새로운 탭에 시트를 엽니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Click Print to open the sheet in a new tab with the print dialog ready.": {
   "t": "인쇄를 클릭하면 인쇄 대화 상자가 준비된 새 탭에 시트를 엽니다.",
@@ -10846,6 +11098,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "Clicking right on a valve picks the valve. Clicking anywhere else on a pipe picks the pipe.": {
+  "t": "밸브에서 오른쪽 클릭 밸브를 선택합니다. 파이프에서 다른 곳에 클릭하면 파이프를 선택합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Clicking the basemap with the check mark applies that same basemap again.": {
   "t": "체크 마크가 기본 맵을 클릭하면 동일한 기본 맵이 다시 적용됩니다.",
@@ -12083,6 +12341,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "Connected up to valves": {
+  "t": "밸브 연결",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Connected. {total} active in the table, {shown} would show in this app right now.": {
   "t": "연결. {total} 테이블에서 활동, {shown} 이 앱에서 지금 볼 수 있습니다.",
   "src": "libretranslate",
@@ -12166,6 +12430,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Contacting service...": {
+  "t": "연락처 ...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Container Type": {
   "t": "컨테이너 유형",
@@ -12743,6 +13013,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Copy list": {
+  "t": "복사 목록",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Copy log": {
   "t": "비밀번호",
   "src": "libretranslate",
@@ -12893,6 +13169,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Could not connect to the selected map. The map may still be loading. Please wait and try again.": {
+  "t": "선택한지도에 연결할 수 없습니다. 지도는 아직도 적재될지도 모릅니다. 다시 시도하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Could not copy the link": {
   "t": "링크를 복사 할 수 없습니다",
   "src": "libretranslate",
@@ -13018,6 +13300,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-11-30"
+ },
+ "Could not read this layer. Check the URL and that you can open it in a browser.": {
+  "t": "이 층을 읽을 수 없습니다. URL을 확인하고 브라우저에서 열 수 있습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Could not read widgets from app config.": {
   "t": "app config에서 위젯을 읽을 수 없습니다.",
@@ -13768,6 +14056,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Data added to this app": {
+  "t": "이 앱에 추가된 데이터",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Data Font Size": {
   "t": "데이터 글꼴 크기",
@@ -15701,6 +15995,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Done adding": {
+  "t": "Done 추가",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Donut Chart": {
   "t": "Donut 차트",
   "src": "libretranslate",
@@ -17033,6 +17333,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Each point shows on the map: green for a starting point, red for a barrier. Remove one with the X beside it in the list.": {
+  "t": "지도에 각 점 쇼: 시작점을 위한 녹색, 장벽을 위해 빨강. 목록에서 X와 함께 제거하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Each result opens the popup already configured on its layer. For": {
   "t": "각 결과는 이미 층에 형성된 팝업을 엽니다. 제품 정보",
   "src": "libretranslate",
@@ -18275,6 +18581,12 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "Enter a URL first.": {
+  "t": "URL을 먼저 입력합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Enter a URL or select a data source": {
   "t": "URL을 입력하거나 데이터 소스를 선택",
   "src": "libretranslate",
@@ -18509,6 +18821,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Enter the URL of one layer. It ends with a layer number, for example /FeatureServer/0.": {
+  "t": "1개의 층의 URL을 입력하십시오. 그것은 층 번호로, 예를 들면 /FeatureServer/0.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Enter the Well-Known ID (EPSG code) for your coordinate system. Examples: 2180 (Poland ETRS89), 25832 (Germany ETRS89 UTM32), 27700 (UK OSGB 1936).": {
   "t": "좌표계를 위한 Well-Known ID (EPSG 부호)를 입력하십시오. 예: 2180 (폴란드 ETRS89), 25832 (독일 ETRS89 UTM32), 27700 (영국 OSGB 1936).",
   "src": "libretranslate",
@@ -18712,6 +19030,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Error: {detail}": {
+  "t": "오류: {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Error: {err}": {
   "t": "오류: {err}",
@@ -18928,6 +19252,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Every trace type is turned off in the widget settings.": {
+  "t": "모든 추적 유형은 위젯 설정에서 꺼집니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Everyone in the organization": {
   "t": "조직에서 모두",
@@ -19516,6 +19846,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Export failed: {detail}": {
+  "t": "수출 실패: {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Export failed: {value1}": {
   "t": "수출 실패: {value1}",
@@ -20279,6 +20615,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Features found": {
+  "t": "자주 묻는 질문",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Features found: {features}. Layers: {layers}. Click an item to view details.": {
   "t": "제안되는 특징: {features}. 층: {layers}. 항목을 클릭하여 세부 정보를 볼 수 있습니다.",
   "src": "libretranslate",
@@ -21023,6 +21365,24 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Finds every pipe and point joined to the starting points.": {
+  "t": "모든 파이프를 찾아 시작점에 합류하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Finds the valves that shut off the starting points and the pipes that lose water.": {
+  "t": "시작점과 물을 잃는 파이프를 차단하는 밸브를 찾습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Finds what is joined to the starting points, stopping at the nearest valves.": {
+  "t": "가장 가까운 밸브에 멈출 때 시작점에 무엇이 참여하는지 알아보십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Finish": {
   "t": "제품 정보",
   "src": "libretranslate",
@@ -21707,6 +22067,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "For the Record selection changes trigger. When this is on, the report covers every selected feature together: the layer they were selected from lists exactly those features, and every other layer is searched with their combined shape. When it is off, the report is made at the first selected feature only.": {
+  "t": "기록 선택 변경 트리거. 이 때, 보고서는 각 선택된 기능을 함께 다룹니다: 그들은 목록에서 정확하게 그 특징을 선정하고, 다른 층은 그들의 결합한 모양으로 검색됩니다. 그것은 꺼질 때, 보고서는 첫 번째 선택된 기능에서만 이루어집니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "for this view. The map widget selection will NOT be changed.": {
   "t": "이 전망입니다. 지도 위젯 선택은 변경되지 않습니다.",
   "src": "libretranslate",
@@ -21808,6 +22174,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Formula": {
+  "t": "제품 정보",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Forward": {
   "t": "제품정보",
@@ -22252,6 +22624,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Geocoder reachable.": {
+  "t": "Geocoder 적용 가능.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Geocoder URL": {
   "t": "Geocoder의 URL",
@@ -24851,6 +25229,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Import failed: {detail}": {
+  "t": "수입 실패: {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Import failed: {value1}": {
   "t": "수입 실패: {value1}",
   "src": "libretranslate",
@@ -25475,6 +25859,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Inputs": {
+  "t": "제품정보",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Insert (always add new)": {
   "t": "삽입(always add new)",
   "src": "libretranslate",
@@ -25721,6 +26111,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Irrigation water is under pressure and can come from more than one side. The tool checks every side, so a valve only makes the list when water can still reach it.": {
+  "t": "관개 물은 압력의 밑에 있고 1개의 측에서 올 수 있습니다. 공구는 각 측을 검사합니다, 그래서 벨브는 물이 아직도 도달할 때 명부를 만듭니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "is empty": {
   "t": "비어 있는",
   "src": "libretranslate",
@@ -25750,6 +26146,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "it is not a Mailing Labels settings file.": {
+  "t": "Mailing Labels 설정 파일이 아닙니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "It picks up a parcel you clicked, features chosen in a Select, Table or Query widget, and shapes an app has drawn on the map.": {
   "t": "클릭 한 소포를 선택, 선택된 기능, 테이블 또는 Query 위젯, 그리고 응용 프로그램을 형성 지도에 그려.",
@@ -26957,6 +27359,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Layer source": {
+  "t": "층 근원",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Layer title": {
   "t": "층 제목",
   "src": "libretranslate",
@@ -27022,6 +27430,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Layer: {layer}": {
+  "t": "층: {layer}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Layers": {
   "t": "제품정보",
@@ -28049,6 +28463,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "List copied.": {
+  "t": "복사 된 목록.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "List view style": {
   "t": "본문 바로가기",
   "src": "libretranslate",
@@ -28498,6 +28918,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Loading the data list...": {
+  "t": "데이터 목록 로딩...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Loading updates…": {
   "t": "로딩...",
@@ -31361,6 +31787,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Nearby valves already cut off by the others: {count}": {
+  "t": "Nearby 밸브는 이미 다른 사람에 의해 차단: {count}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Need at least 3 points for a polygon": {
   "t": "다각형을 위한 적어도 3개 점 필요",
   "src": "libretranslate",
@@ -32081,6 +32513,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "No layers found in the selected map.": {
+  "t": "선택한 지도에서 찾을 수 없습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "No layers in this section": {
   "t": "이 단면도에 있는 층 없음",
   "src": "libretranslate",
@@ -32417,6 +32855,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "No pump layer is set, so the list holds every valve around the starting points.": {
+  "t": "펌프 층은 놓이지 않습니다, 그래서 목록은 출발점의 주위에 각 벨브를 붙듭니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "No rating": {
   "t": "평가 없음",
   "src": "libretranslate",
@@ -32633,6 +33077,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "No valve sits between these pipes and the pump. Shut them off at the pump.": {
+  "t": "벨브는 이 관과 펌프 사이 앉습니다. 펌프에서 그들을 닫습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "No valves were found around these pipes.": {
+  "t": "이 관의 주위에 벨브가 발견되지 않았습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "No visible snappable layers found.": {
   "t": "눈에 보이는 snappable 층 없음.",
   "src": "libretranslate",
@@ -32788,6 +33244,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Not a field in this layer: {names}": {
+  "t": "이 층에 있는 분야 없음: {names}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Not available while Map only is on: layout elements are skipped.": {
   "t": "Map만 사용할 수 없습니다: layout 엘리먼트는 건너뛰고 있습니다.",
@@ -32969,6 +33431,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Nothing found there. Zoom in and click right on a pipe or valve.": {
+  "t": "아무것도 찾을 수 없습니다. Zoom 에서 파이프 또는 밸브에 오른쪽 클릭.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Nothing happened after I clicked a card: wait for the blue bar to finish. If the map still does not move, reload the page and try once more.": {
   "t": "카드를 클릭 한 후 아무것도 일어났습니다. 파란색 바를 마무리합니다. 지도가 여전히 이동하지 않는 경우, 페이지를 다시로드하고 한번 시도하십시오.",
   "src": "libretranslate",
@@ -33016,6 +33484,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Nothing in this guide matches that word.": {
+  "t": "이 가이드의 아무것도 그 단어 일치.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Nothing is found where you know a feature is: the click landed just off the edge. Zoom in and click again, nearer the middle of the feature.": {
   "t": "기능이 무엇인지 알 수 없습니다 : 클릭은 가장자리에서 착륙. Zoom 에서 다시 클릭, 기능의 중간 근처.",
@@ -33298,6 +33772,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "of {total}": {
+  "t": "이름 * {total}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "off": {
   "t": "뚱 베어",
@@ -34595,6 +35075,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Other points": {
+  "t": "다른 점",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Other ways to look up a place": {
   "t": "다른 방법을 찾아 장소",
   "src": "libretranslate",
@@ -34606,6 +35092,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Out of water": {
+  "t": "물에서",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Outline": {
   "t": "제품정보",
@@ -35933,6 +36425,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Pick a trace type, add a starting point on the map, then press Run.": {
+  "t": "추적 유형 선택,지도에 시작점을 추가, 다음 실행을 누릅니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Pick a traverse point on the map to hold fixed while rotating or scaling": {
   "t": "회전 또는 스케일링 동안 고정 된지도의 가로 지점을 선택",
   "src": "libretranslate",
@@ -36142,6 +36640,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Pipes": {
+  "t": "파이프",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Pixel tolerance used when selecting existing parcel lines to edit": {
   "t": "기존 소포를 선택하여 편집할 때 사용하는 화소 포용력",
@@ -37235,6 +37739,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Press \"{reset}\" to clear all points and start over.": {
+  "t": "보도자료{reset}\"모든 지점을 정리하고 시작하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Press \"{run}\".": {
+  "t": "보도자료{run}·",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Press / anywhere in the widget to jump to the search box. Escape clears it.": {
   "t": "검색 상자에 점프 위젯에서 / 어디서나. 탈출은 그것을 맑게합니다.",
   "src": "libretranslate",
@@ -38069,6 +38585,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Pumps": {
+  "t": "펌프 펌프",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Punjabi (ਪੰਜਾਬੀ)": {
   "t": "바카라사이트",
   "src": "libretranslate",
@@ -38501,6 +39023,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Reading the layer...": {
+  "t": "층을 읽으십시오 ...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Reading the map for dated layers...": {
   "t": "dated 레이어에 대한지도를 읽으십시오 ...",
   "src": "libretranslate",
@@ -38512,6 +39040,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Reading the network...": {
+  "t": "네트워크 읽기 ...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Reading the numbers": {
   "t": "번호 읽기",
@@ -38531,11 +39065,23 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Reading the result": {
+  "t": "결과 읽기",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Reading the results": {
   "t": "결과 읽기",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Reading the selection...": {
+  "t": "선택 읽기 ...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Reading values…": {
   "t": "독서 값 ...",
@@ -39046,6 +39592,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Remove {label}": {
+  "t": "기타 제품 {label}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Remove {layerTitle}": {
   "t": "기타 제품 {layerTitle}",
@@ -39575,6 +40127,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Report on the whole selection": {
+  "t": "전체 선택에 대한 보고서",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Report Options": {
   "t": "옵션 정보",
   "src": "libretranslate",
@@ -39863,6 +40421,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "REST service URL": {
+  "t": "REST 서비스 URL",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "REST Service URL": {
   "t": "REST 서비스 URL",
   "src": "libretranslate",
@@ -39970,6 +40534,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Results cleared.": {
+  "t": "결과 정리.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Results found:": {
   "t": "검색 결과:",
@@ -40469,6 +41039,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Run": {
+  "t": "지원하다",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Run a trace to see results here.": {
+  "t": "결과를 보려면 추적을 실행하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Run Check data before every load. It is quick, and it catches most of the trouble.": {
   "t": "각 짐의 앞에 검사 자료를 실행하십시오. 그것은 빠르고, 그것은 문제의 대부분을 잡아.",
   "src": "libretranslate",
@@ -40498,6 +41080,18 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "sample data": {
+  "t": "표본 자료",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Sample Recipient": {
+  "t": "표본 Recipient",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Samples": {
   "t": "샘플",
@@ -40636,6 +41230,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "Save says the target layers could not be loaded: the layers are set up, but the app could not open them. Check that you are signed in and allowed to edit them, then try again. If it keeps happening, tell the app owner.": {
+  "t": "Save는 대상 레이어가로드되지 않을 수 있다고 말합니다. 레이어가 설정되지만 앱은 열 수 없습니다. 당신이 서명하고 편집 할 수 있도록, 다음 다시 시도. 일이 계속되면 앱 소유자에게 알려줍니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Save Settings": {
   "t": "설정 저장",
@@ -41417,6 +42017,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Search this guide": {
+  "t": "이 가이드",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Search tickets": {
   "t": "관련 상품",
   "src": "libretranslate",
@@ -41987,6 +42593,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Select at least one trace type.": {
+  "t": "적어도 하나의 추적 유형을 선택하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Select by:": {
   "t": "선택하기:",
   "src": "libretranslate",
@@ -42365,6 +42977,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Select traces": {
+  "t": "선택 추적",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Select which field contains {fieldType} data": {
   "t": "어떤 필드를 선택 {fieldType} 제품정보",
   "src": "libretranslate",
@@ -42418,6 +43036,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-08"
+ },
+ "Selected feature": {
+  "t": "선택된 기능",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Selected features": {
   "t": "선택된 기능",
@@ -42568,6 +43192,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Selection of {count} features": {
+  "t": "선택하기 {count} 지원하다",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Selection operations": {
   "t": "선택 작업",
@@ -43073,6 +43703,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Settings exported to {file}.": {
+  "t": "설정에 수출 {file}·",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Settings file": {
   "t": "설정 파일",
   "src": "libretranslate",
@@ -43102,6 +43738,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Settings imported successfully.": {
+  "t": "설정은 성공적으로 가져옵니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Settings imported. Remember to save the widget.": {
   "t": "반환된 설정. 위젯을 저장하는 것을 기억하십시오.",
@@ -45917,6 +46559,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "Start at label number, 1 to {total}": {
+  "t": "라벨 번호에서 시작, 1 에 {total}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Start collapsed when the app loads": {
   "t": "앱로드가 붕괴될 때",
   "src": "libretranslate",
@@ -45934,6 +46582,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Start here": {
+  "t": "현재 위치",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Start here: three steps": {
   "t": "여기에 시작: 세 단계",
@@ -45988,6 +46642,24 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Starting point": {
+  "t": "시작점",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Starting points ({count})": {
+  "t": "출발점 ({count}·",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Starting points and barriers": {
+  "t": "출발점과 장벽",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "starts with": {
   "t": "시작하기",
@@ -48161,6 +48833,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "the file could not be read.": {
+  "t": "파일은 읽을 수 없습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The file is a PDF unless you change it: open Advanced options and pick a Format under Output. PDF is the safe choice for anything you plan to print on paper.": {
   "t": "이 파일은 변경하지 않는 PDF입니다 : 고급 옵션을 열고 출력의 밑에 형식을 선택합니다. PDF는 종이에 인쇄 할 계획이 무엇이든을위한 안전한 선택입니다.",
   "src": "libretranslate",
@@ -48172,6 +48850,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-11-23"
+ },
+ "the file is not valid XML.": {
+  "t": "파일은 XML을 유효하지 않습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "The file lands in your downloads folder, named after your file with the date and time.": {
   "t": "다운로드 폴더의 파일 토지, 날짜와 시간에 파일 후 이름.",
@@ -48359,6 +49043,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The list could not be copied. Select the text and copy it by hand.": {
+  "t": "목록은 복사 할 수 없습니다. 텍스트를 선택하고 손으로 복사하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The list is empty and it was not before: browsing data was cleared, or this is a different browser or computer.": {
   "t": "목록은 비어있고 이전되지 않았습니다. 검색 데이터가 정리되었거나 다른 브라우저 또는 컴퓨터입니다.",
   "src": "libretranslate",
@@ -48473,6 +49163,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The map shows no pump joined to the starting points, so the list holds every valve around them. The pipe data may have a gap.": {
+  "t": "지도는 시작점에 결합된 펌프를 보여줍니다, 그래서 목록은 그 주위에 각 벨브를 붙듭니다. 관 자료에는 간격이 있을지도 모릅니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The map view did not finish loading.": {
   "t": "지도보기는 적재하지 않았다.",
   "src": "libretranslate",
@@ -48539,6 +49235,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The network could not be read. {detail}": {
+  "t": "네트워크는 읽을 수 없습니다. {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "The network has {count} edited areas that still need validating. Results near them may be out of date.": {
+  "t": "네트워크 {count} 아직 유효한 지역을 편집했습니다. 결과에 가까운 날짜가 있을 수 있습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The new layer appears at the top of the list. Use its three-dot menu to change its symbol or remove it.": {
   "t": "새로운 층은 목록의 상단에 나타납니다. 3가지 메뉴를 사용하여 기호를 변경하거나 제거하십시오.",
   "src": "libretranslate",
@@ -48592,6 +49300,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "The panel switches to \"{results}\". The result is also colored on the map.": {
+  "t": "패널 스위치를 \"{results}· 결과도지도에 색입니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "The parcel polygon is built from the Boundary Lines only, then saved with the name, description, and stated area. If no line is marked Boundary Line, no polygon is created.": {
   "t": "소포 다각형은 경계선에서, 그 후에 이름, 묘사 및 진술한 지역으로 저장됩니다. 라인이 표시되지 않는 경우 경계선이 없습니다. 폴라곤은 없습니다.",
@@ -48887,6 +49601,18 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The selected feature has no mailing data: likely a confidential record. Nothing to export.": {
+  "t": "선택한 기능에는 메일링 데이터가 없습니다. 수출에 아무것도.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "The selected feature has no mailing data: likely a confidential record. Nothing to print.": {
+  "t": "선택한 기능에는 메일링 데이터가 없습니다. 인쇄 할 수 없습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The selected file could not be read.": {
   "t": "선택한 파일은 읽을 수 없습니다.",
   "src": "libretranslate",
@@ -48916,6 +49642,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-26"
+ },
+ "The service answered with HTTP {status}.": {
+  "t": "HTTP 응답 서비스 {status}·",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "the service did not respond in time.": {
   "t": "서비스는 시간에 응답하지 않았다.",
@@ -49061,6 +49793,12 @@
   "reviewed": false,
   "added": "2026-10-08"
  },
+ "The target layers are set in the widget settings but could not be loaded. Check that the layers are still in the app, that you are signed in with access to edit them, and the browser console for the reason.": {
+  "t": "대상 레이어는 위젯 설정에서 설정하지만로드 할 수 없습니다. 레이어가 여전히 앱에 있는지 확인, 당신이 편집 할 수있는 액세스와 서명하고, 이유에 대한 브라우저 콘솔.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The text of the menu row. Leave it empty to use the name inside the file.": {
   "t": "메뉴 행의 텍스트. 파일 내부 이름을 비우기.",
   "src": "libretranslate",
@@ -49103,6 +49841,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "The trace did not finish. {detail}": {
+  "t": "추적이 완료되지 않았습니다. {detail}",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "The trash is empty.": {
   "t": "쓰레기는 비어 있습니다.",
   "src": "libretranslate",
@@ -49126,6 +49870,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "The URL responded but does not look like a GeocodeServer.": {
+  "t": "URL이 응답하지만 GeocodeServer처럼 보이지 않습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "The URL returned a web page, not a font - on GitHub, use the Raw file URL (raw.githubusercontent.com), not the page URL.": {
   "t": "URL은 웹 페이지를 반환, 글꼴이 아닙니다 - GitHub에서, 원시 파일 URL을 사용 (raw.githubusercontent.com), 페이지 URL이 아닙니다.",
@@ -49601,6 +50351,12 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "This data has no service URL, so it cannot be used here. Pick a feature layer that comes from a service.": {
+  "t": "이 데이터는 서비스 URL이 없습니다, 그래서 여기에 사용할 수 없습니다. 서비스에서 제공되는 기능 레이어를 선택합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "this device’s memory limit": {
   "t": "이 장치의 메모리 제한",
   "src": "libretranslate",
@@ -49648,6 +50404,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-26"
+ },
+ "This formula cannot be read. Check the brackets, the operators and the curly braces around field names.": {
+  "t": "이 수식은 읽을 수 없습니다. 브래킷, 연산자 및 컬리 브레이스를 필드 이름에 체크하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "This guide follows the app: it only describes the buttons this app is showing you.": {
   "t": "이 가이드는 앱을 따릅니다: 이 앱을 보여주는 버튼만 설명합니다.",
@@ -49793,11 +50555,35 @@
   "reviewed": false,
   "added": "2026-10-09"
  },
+ "This tool follows how the pipes are joined and answers questions like which valves to close. Pick a topic below.": {
+  "t": "이 도구는 파이프가 결합되어 밸브가 닫히는 것과 같은 질문에 대한 답을 따릅니다. 아래 주제를 선택합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "This tool is not joined to a map. The app owner needs to pick a map in the widget settings.": {
+  "t": "이 도구는지도에 가입하지 않습니다. 앱 소유자는 위젯 설정에서지도를 선택해야합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "This tool is not set up yet. The app owner needs to add the service address in the widget settings.": {
+  "t": "이 도구는 아직 설정되지 않습니다. 앱 소유자는 위젯 설정에서 서비스 주소를 추가해야합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "This URL is not a geocode service Experience Builder can read.": {
   "t": "이 URL은 geocode 서비스 경험 빌더가 읽을 수 없습니다.",
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "This URL is not a single feature layer.": {
+  "t": "이 URL은 단일 기능 층이 아닙니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "This widget allows you to create printable mailing labels from feature layer data in your map.": {
   "t": "이 위젯은지도의 기능 레이어 데이터에서 인쇄 가능한 메일링 라벨을 만들 수 있습니다.",
@@ -50861,6 +51647,54 @@
   "reviewed": false,
   "added": "2026-10-12"
  },
+ "Trace finished. See the Results tab.": {
+  "t": "Trace 완료. 결과 탭을 참조하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace Network": {
+  "t": "Trace 네트워크",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace result pipes": {
+  "t": "공급 업체",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace result valves": {
+  "t": "Trace 결과 밸브",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace starting points and barriers": {
+  "t": "추적 시작점 및 장벽",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace types": {
+  "t": "Trace 유형",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Trace types ({count})": {
+  "t": "Trace 유형 ({count}·",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Tracing...": {
+  "t": "기타...",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Trailing": {
   "t": "오시는 길",
   "src": "libretranslate",
@@ -51508,6 +52342,18 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Under \"{starts}\", press \"{add}\" and click the pipe or valve on the map.": {
+  "t": "이름 *{starts}\", 프레스 \"{add}\"지도에 파이프 또는 밸브를 클릭합니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Under \"{types}\", pick what you want to know.": {
+  "t": "이름 *{types}\", 당신이 알고 싶은 것을 선택하십시오.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "Under {advanced}, {section} decides how much of the map lands on the page.": {
   "t": "이름 * {advanced}· {section} 페이지에 맵 토지의 얼마나 많은 결정.",
@@ -52295,6 +53141,12 @@
   "reviewed": false,
   "added": "2026-11-30"
  },
+ "Use a feature layer without adding it to the map. Pick it from the data added to this app, or paste its REST URL. Selected features are still outlined on the map.": {
+  "t": "맵에 추가하지 않고 기능 레이어를 사용합니다. 이 응용 프로그램에 추가 된 데이터에서 선택하거나 REST URL을 붙여 넣으십시오. 선택된 기능은 여전히 지도에 표시됩니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
  "Use a label for a scalar row expression. Leave the label blank when the Arcade returns a full Popup Element dictionary, such as { type: 'text', text: content }. Full popup expressions replace the automatically generated attribute rows.": {
   "t": "scalar 행식을 위한 라벨을 사용합니다. 아케이드가 { type: 'text', text: content }와 같은 전체 팝업 요소 사전을 반환할 때 라벨 공백을 남겨 주세요. 전체 팝업 표현은 자동으로 생성 된 속성 줄을 대체합니다.",
   "src": "libretranslate",
@@ -52858,6 +53710,42 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-09"
+ },
+ "Valve": {
+  "t": "밸브 밸브",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valve to close": {
+  "t": "밸브 닫기",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves": {
+  "t": "밸브 밸브",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves ({count})": {
+  "t": "밸브 ({count}·",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves to close": {
+  "t": "밸브 닫기",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
+ },
+ "Valves to close ({count})": {
+  "t": "밸브 닫기 ({count}·",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "var(--calcite-color-status-danger, #d83020)": {
   "t": "var(----calcite-color-status-danger, #d83020)를 표현합니다.",
@@ -54670,6 +55558,12 @@
   "src": "libretranslate",
   "reviewed": false,
   "added": "2026-10-12"
+ },
+ "You can pick more than one. Each one gets its own result.": {
+  "t": "더 많은 것을 선택할 수 있습니다. 각자는 그것의 자신의 결과를 얻습니다.",
+  "src": "libretranslate",
+  "reviewed": false,
+  "added": "2026-12-02"
  },
  "You can right click on top of your own markers and notes; the menu works there too.": {
   "t": "자신의 마커와 노트의 상단에 오른쪽 클릭 할 수 있습니다. 메뉴도 작동합니다.",
