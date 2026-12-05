@@ -36,7 +36,7 @@ jobs:
         with:
           node-version: 22
       - name: Cache LibreTranslate language models
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/lt-models
           key: lt-models-v1
@@ -68,7 +68,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Cache Opus-MT model and pip
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/.cache/huggingface
