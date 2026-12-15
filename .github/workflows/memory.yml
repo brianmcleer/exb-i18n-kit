@@ -64,7 +64,7 @@ jobs:
       # Bosnian, Croatian and Serbian: LibreTranslate has no model for them. A small
       # LibreTranslate-compatible server (tools/opus-mt-server.py, Helsinki-NLP Opus-MT,
       # CC-BY-4.0) fills them on CPU. If it fails to start, those three are skipped this run.
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Cache Opus-MT model and pip
