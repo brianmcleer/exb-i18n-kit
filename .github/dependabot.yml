@@ -16,6 +16,10 @@ updates:
       - dependency-name: "@arcgis/*"
       - dependency-name: "react"
       - dependency-name: "react-dom"
+      # The kit uses the classic TypeScript compiler API (ts.createSourceFile, ts.SyntaxKind),
+      # which TypeScript 7 does not expose. Hold at 5.x/6.x until lib/ is ported (see PR #28).
+      - dependency-name: "typescript"
+        versions: [">=7.0.0"]
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
