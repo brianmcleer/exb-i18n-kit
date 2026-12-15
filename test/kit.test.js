@@ -518,7 +518,8 @@ test('module UI metadata uses getters and follows locale changes after import', 
   wireWidget(dir,{apply:true})
   const source=fs.readFileSync(file,'utf8')
   assert.match(source,/get description \(\) \{ return __t\("fullSheetLabel"\) \}/)
-  const helperContext={exports:{},require:()=>({default:{fullSheetLabel:'Full sheet label'}})}
+  // TypeScript 6 turns esModuleInterop on by default, so the stand-in module is marked as an ES module.
+  const helperContext={exports:{},require:()=>({__esModule:true,default:{fullSheetLabel:'Full sheet label'}})}
   vm.runInNewContext(ts.transpileModule(helperSource('./translations/default'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,helperContext)
   const ctx={exports:{},require:()=>helperContext.exports}
   vm.runInNewContext(ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,ctx)
@@ -811,6 +812,9 @@ test('wired widget type-checks clean under strict settings (typed jimu stand-ins
   labelsModule(dir)
   // ES2015 libs, as in the Experience Builder client's tsconfig: newer APIs must not be assumed.
   const options = { noEmit: true, strict: true, noImplicitReturns: true, jsx: ts.JsxEmit.React, target: ts.ScriptTarget.ES2015, lib: ['lib.es2015.d.ts'], module: ts.ModuleKind.ESNext, moduleResolution: ts.ModuleResolutionKind.Node10 || ts.ModuleResolutionKind.NodeJs, esModuleInterop: true, types: [] }
+  // TypeScript 6 reports node10 module resolution (what the Experience Builder client uses) as deprecated.
+  // The client silences that the same way. TypeScript 5 rejects the value '6.0', so set it on 6 and later only.
+  if (parseInt(ts.version, 10) >= 6) options.ignoreDeprecations = '6.0'
   assert.deepStrictEqual(typeCheck(ts, dir, options), [], 'sample starts with zero diagnostics')
   return localizeWidget(dir, {}).then(run => {
     assert.ok(fs.existsSync(path.join(dir, 'src/runtime/i18n-t.ts')), 'helper generated')
